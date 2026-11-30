@@ -56,23 +56,31 @@ curl -N https://api.imagenhub.ai/api/tasks/{task_id}/stream \
   -H "Authorization: Bearer sk_igh_YOUR_KEY"
 ```
 
-Each SSE event contains a JSON-encoded task object. The stream closes automatically when the task reaches `success` or `error`.
+Each change is an event named `task`, whose data is the task as it stands. The stream closes after the task reaches `success` or `error`.
 
 ### JavaScript example
 
-```javascript
-const eventSource = new EventSource(
-  'https://api.imagenhub.ai/api/tasks/019d29c6.../stream',
-  { headers: { 'Authorization': 'Bearer sk_igh_YOUR_KEY' } }
-);
+This uses the [`eventsource`](https://www.npmjs.com/package/eventsource) package, since the browser's own `EventSource` cannot send an `Authorization` header:
 
-eventSource.onmessage = (event) => {
+```javascript
+import { EventSource } from 'eventsource';
+
+const source = new EventSource('https://api.imagenhub.ai/api/tasks/019d29c6.../stream', {
+  fetch: (url, init) =>
+    fetch(url, {
+      ...init,
+      headers: { ...init.headers, Authorization: 'Bearer sk_igh_YOUR_KEY' },
+    }),
+});
+
+source.addEventListener('task', (event) => {
   const task = JSON.parse(event.data);
-  if (task.status === 'success') {
-    console.log('Images:', task.output);
-    eventSource.close();
+
+  if (task.status === 'success' || task.status === 'error') {
+    console.log(task.output, task.error);
+    source.close();
   }
-};
+});
 ```
 
 ## Output format
@@ -87,7 +95,7 @@ On success, the `output` field contains an array of image URLs on our CDN:
 }
 ```
 
-The URLs do not expire, but an API run's images are deleted after **30 days**. From then on `output_expired` is `true` and `output` holds `null` in their place, so download anything you want to keep.
+The URLs do not expire, but an API run's images are deleted after **30 days**. `output_expires_at` says when. From then on `output` holds `null` in their place, so download anything you want to keep.
 
 ## Showing an input image
 

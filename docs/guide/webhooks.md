@@ -35,31 +35,52 @@ Sending `"webhook_url": null` suppresses the callback for that one generation, e
 
 ### Task callback payload
 
+`data` is the task, the same object `GET /api/tasks/{id}` returns, without its `steps`:
+
 ```json
 {
   "id": "evt_9f0c1b2e-4a7d-4b1c-9e3a-2f5c7d8e1a0b",
   "type": "task.succeeded",
-  "occurred_at": "2026-08-17T09:14:22+00:00",
+  "occurred_at": "2026-11-30T09:14:22+00:00",
   "data": {
-    "task_id": "0198f2a1-6c33-7b0e-9d21-4c5e6f7a8b90",
-    "url": "https://api.imagenhub.ai/api/tasks/0198f2a1-6c33-7b0e-9d21-4c5e6f7a8b90",
+    "id": "0198f2a1-6c33-7b0e-9d21-4c5e6f7a8b90",
     "status": "success",
     "post_processing_status": null,
-    "model": "flux-schnell",
-    "template_id": "01a18625-02d6-71a6-8e7f-2c7184a6b757",
+    "model": {
+      "id": 12,
+      "name": "google/gemini-2.5-flash-image/edit",
+      "display_name": "Nano Banana Edit(Gemini 2.5)",
+      "owner": { "slug": "google", "display_name": "Google" }
+    },
+    "template": { "id": "01a18625-02d6-71a6-8e7f-2c7184a6b757", "name": "Product on white" },
+    "workflow_run": null,
+    "input": { "prompt": "the product on a white background" },
     "output": ["https://cdn.imagenhub.ai/outputs/0198f2a1/0.png"],
-    "error": null
+    "output_expires_at": "2026-12-30T09:14:22Z",
+    "thumbnail_url": null,
+    "error": null,
+    "fallback_from": null,
+    "total_credit_cost": 15,
+    "byok_fee": 0,
+    "billing_source": "system",
+    "api_key": { "id": 7, "name": "prod-key" },
+    "metadata": null,
+    "created_at": "2026-11-30T09:14:02Z",
+    "started_at": "2026-11-30T09:14:03Z",
+    "ended_at": "2026-11-30T09:14:22Z"
   }
 }
 ```
 
-`type` is `task.succeeded` when the generation produced output and `task.failed` when it did not. A run whose post-processing failed still arrives as `task.succeeded`, because you did get an image; check `post_processing_status` to learn it is not the image you asked for.
+`type` is `task.succeeded` when the generation produced output and `task.failed` when it did not. A run whose post-processing failed still arrives as `task.succeeded`, because you did get an image; check `data.post_processing_status` to learn it is not the image you asked for.
 
-`template_id` is the template the generation ran from, `null` for a freeform one.
+A failed task carries `data.error` as `{ "type": ..., "message": ... }`. Branch on `type`; the wording of `message` can change.
+
+`data.template` is `null` for a generation run without a template.
 
 `occurred_at` is when the task finished, not when the attempt was sent. After a retry backlog clears, a burst of events arrives at once and this is what tells them apart.
 
-Every key is always present, `null` where it does not apply, so a statically typed receiver decodes one fixed shape.
+Every key is always present, `null` where it does not apply, so a statically typed receiver decodes one fixed shape. See [Tasks API changes](/guide/tasks-api-changes) if your receiver was written for the earlier payload.
 
 ## Event webhooks
 
@@ -162,7 +183,7 @@ The body is the [task callback payload](#task-callback-payload), so one receiver
 They differ from a task callback in a few ways:
 
 - They fire for every generation your organization submits, wherever it started and whether or not its request named a callback URL.
-- A generation with both a callback and an event webhook produces two deliveries with two event ids. Correlate them on `data.task_id`.
+- A generation with both a callback and an event webhook produces two deliveries with two event ids. Correlate them on `data.id`.
 - Task callbacks are delivered first, so when receivers are slow, these events can arrive after the callback for the same generation.
 
 A generation with post-processing sends one event, for the generation you submitted, and none for its steps. One whose post-processing failed still arrives as `task.succeeded`, as on a callback; check `post_processing_status`.
@@ -207,7 +228,7 @@ Event types are permanent. New ones may be added, so treat an unfamiliar `type` 
 
 The two are separate, and configuring one has no effect on the other. A task callback goes to the URL that one request nominated, so a program can stop polling. A `task.failed` alert goes wherever your organization said, so a person finds out.
 
-Configure both and one failed generation produces two deliveries with two different event ids. Correlate them on `data.task_id`.
+Configure both and one failed generation produces two deliveries with two different event ids. Correlate them on `data.id`.
 
 The alert carries the task callback payload exactly as shown above, so `task.failed` means one thing however it reached you. Unlike the three account conditions, it has no `alert_key`, `opened_at` or `resolved_at`, because there is nothing to pair it with.
 
@@ -287,7 +308,7 @@ Because a delivery can be retried for hours, decide which is newer from `opened_
 
 A condition subscribed to by two channels produces two deliveries, each with its own `id` and its own `webhook-id`. They are two genuine messages rather than a duplicate, so a receiver you can reach both ways should not collapse them.
 
-Deduplicate on `webhook-id`, which identifies one delivery and stays stable across its retries. To recognise the same underlying problem arriving by two routes, use `alert_key` for a condition and `data.task_id` for a failed generation.
+Deduplicate on `webhook-id`, which identifies one delivery and stays stable across its retries. To recognise the same underlying problem arriving by two routes, use `alert_key` for a condition and `data.id` for a failed generation.
 
 ### Two things worth knowing
 
