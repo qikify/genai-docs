@@ -4,6 +4,8 @@ All notable changes to the ImagenHub API.
 
 ## Unreleased
 
+A task has one shape everywhere, and the keys, routes and stream messages it replaced are removed as of 30 November 2026, ahead of the 18 January 2027 date announced before. Webhooks no longer send `data.task_id`, `data.url` or `data.template_id`, and a stream handler has to listen for the `task` event. `GET /tasks/{id}` adds `steps`. See [Tasks API changes](/guide/tasks-api-changes).
+
 Removed the live/test API key distinction. There is now one kind of key, prefixed `sk_igh_`.
 
 A `sk_test_` key never behaved differently from a `sk_live_` one — both generated real images and deducted real credits — so the documentation describing test keys as free was wrong. Keys already issued under either prefix continue to work unchanged; the `type` field is gone from the key resource and from the `/ping` response.

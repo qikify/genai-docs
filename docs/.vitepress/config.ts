@@ -98,6 +98,7 @@ export default defineConfig({
             { text: 'Models & Providers', link: '/guide/models-and-providers' },
             { text: 'Image Generation', link: '/guide/image-generation' },
             { text: 'Webhooks', link: '/guide/webhooks' },
+            { text: 'Tasks API changes', link: '/guide/tasks-api-changes' },
             { text: 'Templates', link: '/guide/templates' },
             { text: 'Organization', link: '/guide/organization' },
           ],

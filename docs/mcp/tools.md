@@ -68,11 +68,11 @@ Status and result of one generation. While running, status is `created` or `proc
 |---|---|---|
 | `task_id` | string · **required** | Task id from `generate-image`. |
 
-Returns the task with its status and, when finished, output images. REST equivalent: [`GET /tasks/{task}`](/api/getTask).
+Returns the task with its status and, when finished, output images, plus its `steps`: the generation and each post-processing step, with the attempts each made. REST equivalent: [`GET /tasks/{task}`](/api/getTask).
 
 ## `list-tasks`
 
-The account's generation tasks, most recent first, with status and model. Filter to review a batch — e.g. failed runs from one template.
+The account's generation requests, newest first, with status, model, output links and cost. Filter to review a batch — e.g. failed runs from one template.
 
 | Parameter | Type | Description |
 |---|---|---|
@@ -80,6 +80,6 @@ The account's generation tasks, most recent first, with status and model. Filter
 | `template_id` | string | Only tasks from this template (UUID). |
 | `model_id` | integer | Only tasks from this model id. |
 | `per_page` | integer | Results per page (1–100, default 15). |
-| `page` | integer | Page number. |
+| `cursor` | string | The `meta.next_cursor` of the previous page. |
 
 Returns a paginated list of tasks. REST equivalent: `GET /tasks`.
