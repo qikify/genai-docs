@@ -121,6 +121,7 @@ export default defineConfig({
             { text: 'Reference Image Mapping', link: '/guide/reference-image-mapping' },
             { text: 'Batch Editor', link: '/guide/batch-editor' },
             { text: 'Variable Runner', link: '/guide/variable-runner' },
+            { text: 'Workflows', link: '/guide/workflows' },
           ],
         },
       ],
