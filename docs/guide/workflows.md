@@ -1,8 +1,215 @@
 # Workflows
 
-A template runs one model, then optional post-processing. When you want to compare two models on the same photos, chain several steps, or try a list of prompt values, you end up running things one by one and copying results around.
+**Workflows** are where you build and test templates. Run your setup on your own photos, compare models and prompts side by side, chain several steps, and try a whole list of prompt values. When a setup works, save it as a template.
 
-**Workflows** give you a canvas for that. You place steps, wire them together, press **Run**, and see every result side by side. When a setup works, you save it as a template.
+Each time a template runs, you see one model's result. To find out which model suits your photos, which prompt gives steady results, or which customer option spoils the image, you would have to run things one by one and keep notes. A workflow puts all of that on one screen, and keeps every result together with the setup that made it.
+
+## Workflows in one minute
+
+- Photos go into **Input**. Each step, such as **Edit**, runs one model. Results come out at **Output**.
+- Wire one **Prompt** node into several steps to give them the same prompt.
+- Click **Run**. In **Results**, each row is one photo and each column is one branch, so you compare them side by side.
+- Star the results you like. Select a step and choose **Save as template** to keep its setup.
+
+## What you can do with Workflows
+
+| You want to | Use case | Main nodes |
+| --- | --- | --- |
+| Find the model or prompt that works best on your photos | [Compare models or prompts](#compare) | Input, Prompt, several Edit steps |
+| Make sure every option your customers can pick gives a good image | [Check every customer option](#options) | Prompt, Variables |
+| Get a ready-to-use image from one run | [Chain steps](#chain) | Edit, Remove background |
+| Keep tasks running when the main model has a problem | [Pick a backup template](#backup) | Several Edit steps |
+| Find ideas for a new collection | [Explore styles and themes](#explore) | Prompt, Variables |
+| Treat many photos the same way | [Process a batch](#batch) | Input, image tools |
+
+If you only need one model on one photo, a [template](./templates.md) is quicker.
+
+### Test like a pro
+
+- **Keep a fixed test set.** Keep 5 to 10 photos in a workflow of their own, so every comparison runs on the same photos. Include the hard cases your customers send: dark or backlit photos, two pets or two people, very dark or very light fur, side angles, small or compressed images, and busy backgrounds.
+- **Change one thing at a time.** Change the model or the prompt, not both, so you know what made the difference.
+- **Start small.** Run 2 or 3 photos first, then the whole set. **Run** does not show a total before you click it: add up the credits on the steps and multiply by the number of photos or rows.
+- **Star what works.** The **Favourites** tab keeps results from every run of the workflow, with the setup that made them.
+- **Changed only the last step? Use Run selected.** Steps above it that did not change are reused and cost 0 credits.
+
+### Compare models or prompts {#compare}
+
+**Use it when** a new model comes out, your results are not steady, or you are about to create a template.
+
+1. Add your test photos to **Input** and your prompt to a **Prompt** node.
+2. Add one **Edit** step for each model you want to compare. The model list shows the credits for each model.
+3. Wire **Input** and **Prompt** into every step, and every step into **Output**.
+4. Click **Run**, then open **Results**. 3 models on 10 photos make 30 images.
+5. Star the best results. Select the step of the winning model and use [Save as template](#_9-save-it-as-a-template).
+
+To compare two versions of a prompt, use two **Edit** steps with the same model and type a different prompt into each step. For example, if dark fur loses detail, keep your current prompt in one step and add this line in the other:
+
+```text
+For dark fur, show the fur texture with soft highlights so the face and eyes stay clear.
+```
+
+Saving creates a new template. The template you use today stays as it is until you switch to the new one.
+
+**Example.** Two pet photos, one shared prompt, Nano Banana Edit (Gemini 2.5) against Seedream 5 Lite Edit: 4 images, 16 credits, 40 seconds.
+
+```text
+Dress this pet in a red knitted scarf. Keep the same pet, pose and background.
+```
+
+![One Prompt node wired into two Edit steps that use different models.](./assets/wf-04-compare-models.png)
+
+![The results: each row is a photo, each column is a model.](./assets/wf-06-results-grid.png)
+
+A more detailed portrait prompt to start from:
+
+```text
+Turn this photo into a soft watercolor portrait of the same pet.
+Keep the exact face shape, eye color, fur colors and markings.
+Keep the pose and head angle.
+Loose brush strokes, gentle washes of color, plain off-white paper background.
+No text, no border.
+```
+
+**What to look for**
+
+- Does each result keep the same pet or person: face, eye color, fur colors and markings?
+- Which model holds up on the hard photos in your test set?
+- The credits and time on each card: is the cheaper model good enough?
+- Click a card to see the **Setup** that made it.
+
+### Check every customer option {#options}
+
+**Use it when** part of your prompt changes with what the customer picks, such as a color, an outfit or a background, and you want every option to look good before you start selling.
+
+1. In the **Prompt** node, put the part that changes in double braces, for example <code v-pre>{{outfit}}</code>.
+2. Add a **Variables** node and wire it into the **Prompt** node. Add one row per option, or click **Import CSV**.
+3. Keep one photo in **Input**, then click **Run**. Each row runs once, and its result is labeled with its value.
+4. If an option looks wrong, reword it. To run only a few options again, import a short CSV with just those rows. Importing replaces the table.
+5. Switch to another test photo and repeat.
+
+When every option works, use the same wording in your template's prompt. To check the options of a template you have already saved, [Variable Runner](./variable-runner.md) runs that template with a table of values.
+
+**Example**
+
+```text
+Dress this pet in {{outfit}}.
+Keep the same pet: face, eye color, fur colors and markings.
+Keep the pose and the original background.
+The outfit should fit naturally and look like real fabric.
+```
+
+```csv
+outfit
+a red knitted scarf
+a red Santa hat with white trim
+a reindeer antlers headband
+a green elf costume
+a black bow tie at the neck
+```
+
+In our test, <code v-pre>Dress this pet in a {{color}} knitted scarf.</code> with the rows `green` and `yellow` on one photo made 2 images for 8 credits in 8 seconds, with Nano Banana Edit (Gemini 2.5).
+
+![Results labeled Run 1 green and Run 2 yellow.](./assets/wf-18-variables-results.png)
+
+**What to look for**
+
+- An option that changes the face or the fur color.
+- An option the model reads the wrong way, such as a bow tie placed on the head. Say where it goes: `a black bow tie at the neck`.
+
+### Chain steps {#chain}
+
+**Use it when** the image needs more work after the model, such as removing the background for a shirt or a sticker.
+
+1. Build **Input** → **Edit** → **Output** and run it until you like the images.
+2. Add a step after **Edit**, such as **Remove background**, and wire **Edit** → **Remove background** → **Output**.
+3. Select the new step and click **Run selected**. The **Edit** step is reused, so you only pay for the new step.
+4. Select the last step and use **Save as template**. The model step and its prompt go into the template, and **Remove background** becomes its post-processing.
+
+**Example.** **Remove background** was added after an **Edit** step that had already run on 2 photos. **Run selected** made 2 images for 4 credits in 6 seconds, and the edits were not charged again.
+
+![Results of Run selected, showing the Edit and Remove background chain.](./assets/wf-11-run-selected-results.png)
+
+![The new template, with Remove background as post-processing.](./assets/wf-13-new-template.png)
+
+For images you plan to cut out, ask for a plain background with no shadow:
+
+```text
+Turn this photo into a bold cartoon sticker of the same pet.
+Keep the face, eye color, fur colors and markings.
+Thick clean outline around the pet.
+Plain light gray background, no shadow, no text.
+```
+
+A template holds one model step plus post-processing, so a chain with two model steps, such as **Generate** then **Edit**, cannot be saved as a template.
+
+### Pick a backup template {#backup}
+
+**Use it when** you want a backup for each template before a busy period, so tasks keep running if the main model or its provider has a problem.
+
+1. Set up [Compare models or prompts](#compare) with your template's prompt: one **Edit** step with your main model and two with other models as candidates.
+2. Click **Run** and pick the candidate whose results come closest to the main model on the whole test set.
+3. Select that step and use **Save as template**. Give it a clear name, such as "Pet watercolor - Backup".
+4. Open your main template and set the new template as its fallback. See [Fallback Template](./fallback-template.md).
+
+**Example.** 5 test photos and 3 models make 15 images. The cost is the credits of the 3 models added together, times 5.
+
+**What to look for**
+
+- Does the candidate keep the same subject?
+- Is the style close enough that customers would not notice the switch?
+- How long does each candidate take?
+
+**Save as template** does not accept a step that has a **+ Fallback** model, so leave that empty on the step you save. The template's fallback is set on the template itself.
+
+### Explore styles and themes {#explore}
+
+**Use it when** you plan a new season or product line and want to see one photo in many styles before you build templates.
+
+1. Write a prompt with two parts that change, such as <code v-pre>{{style}}</code> and <code v-pre>{{theme}}</code>. The **Variables** table gets one column for each.
+2. Add one row for each combination, or import a CSV with both columns.
+3. Keep one photo in **Input**, click **Run**, and star the combinations you like.
+4. For each favourite, open the card, copy the finished prompt from **Setup**, and try it in [Compare models or prompts](#compare) before you save a template.
+
+**Example**
+
+```text
+Turn this pet photo into a {{style}} illustration with a {{theme}} feel.
+Add a few simple decorations that fit the theme around the pet.
+Keep the same pet: face, eye color, fur colors and markings.
+Centered composition, plain light background, no text.
+```
+
+```csv
+style,theme
+soft watercolor,Christmas
+bold cartoon,Christmas
+soft watercolor,Valentine's Day
+bold cartoon,Valentine's Day
+vintage poster,Halloween
+```
+
+5 rows make 5 images. The cost is the credits of the step times 5.
+
+### Process a batch {#batch}
+
+**Use it when** many photos need the same treatment, such as removing the background from every product photo.
+
+1. Build the chain, for example **Input** → **Remove background** → **Output**, and pick a model for each step.
+2. Try 2 or 3 photos first. Then add the rest, up to 100 photos of 10 MB each.
+3. Click **Run** and keep the page open until every photo has started.
+4. **Download all** saves the results in one ZIP file. **Retry failed** runs only the photos that failed.
+
+**Example.** 20 product photos through **Remove background** cost the credits of that step times 20.
+
+With several photos in **Input**, a **Variables** node can hold only one row.
+
+### Example: build a Christmas template {#journey}
+
+1. [Explore styles and themes](#explore): try 5 combinations on one photo and keep the best 2.
+2. [Compare models or prompts](#compare): run the chosen prompt with 3 models on your test set, and pick a model.
+3. [Check every customer option](#options): test each outfit your customers can choose.
+4. [Chain steps](#chain): add **Remove background**, use **Run selected**, then **Save as template**.
+5. [Pick a backup template](#backup): save a backup and set it on the new template.
 
 ## At a glance
 
@@ -14,16 +221,6 @@ A template runs one model, then optional post-processing. When you want to compa
 | How many prompt variables? | Up to 20, with up to 100 runs in the table |
 | What does it cost? | Each step shows its credits. A step is charged each time it makes an image, so 2 photos through 2 models is 4 charges |
 | Can I reuse a setup? | Yes, with **Save as template** or **Convert to template** |
-
-## When to use it
-
-- **Compare models**: send the same photos and the same prompt to two or more models.
-- **Process many photos**: add up to 100 photos and apply the same steps to each one.
-- **Try prompt values**: run one prompt with a table of colors, styles or backgrounds.
-- **Chain steps**: edit a photo, then remove its background, in one run.
-- **Build a template**: experiment on the canvas, then keep the version that works.
-
-If you only need one model on one photo, a [template](./templates.md) is quicker.
 
 ## How it works
 
@@ -222,16 +419,6 @@ Results show one row for each run, labeled with its values.
 
 ![Results labeled Run 1 green and Run 2 yellow.](./assets/wf-18-variables-results.png)
 
-## Worked example
-
-These runs used two pet photos. Times and credits are what this test showed, and yours depend on the model and the load at the time.
-
-| Run | Setup | Images | Credits | Time |
-| --- | --- | --- | --- | --- |
-| Compare models | 2 photos, 1 shared prompt, Nano Banana Edit (Gemini 2.5) and Seedream 5 Lite Edit | 4 | 16 | 40s |
-| Add background removal | **Run selected** on **Remove background** after the Gemini edit | 2 | 4 | 6s |
-| Try two colors | 1 photo, 2 variable rows, Nano Banana Edit (Gemini 2.5) | 2 | 8 | 8s |
-
 ## Messages you may see
 
 | Message | What to do |
@@ -268,7 +455,7 @@ These runs used two pet photos. Times and credits are what this test showed, and
 
 ## Next steps
 
-Start with one photo and one **Edit** step. Add a second model to compare, then save the winner as a template.
+Start with [Compare models or prompts](#compare) on 3 of your test photos. When you have picked a model, use [Chain steps](#chain) to finish the setup and save it as a template.
 
 - [Templates](./templates.md): save prompts and model settings.
 - [Variable Runner](./variable-runner.md): run a saved template with a table of values.
