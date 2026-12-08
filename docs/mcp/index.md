@@ -14,10 +14,10 @@ It's the same product as the [REST API](/api/) behind the scenes — the same ac
 ## Endpoint
 
 ```
-https://api.imagenhub.ai/mcp/imagenhub
+https://api.imagenhub.ai/mcp
 ```
 
-A single MCP endpoint over Streamable HTTP. Authentication uses your ImagenHub API key — the same key as the REST API. The agent never sees the key; your MCP client holds it and sends it on every call. See [Connecting a Client](/mcp/connecting).
+A single MCP endpoint over Streamable HTTP. Add it to your client and sign in to ImagenHub in the browser. Clients that can't sign in, scripts and servers send an ImagenHub API key instead, the same key as the REST API. See [Connecting a Client](/mcp/connecting).
 
 ## The tools
 
