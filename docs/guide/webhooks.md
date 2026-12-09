@@ -369,7 +369,7 @@ The body is JSON with placeholders written as `{{VARIABLE}}`, substituted into s
 
 ## Verifying the signature
 
-This covers task callbacks, event webhooks, and any alert channel pointing at your own server. Lark channels are verified by Lark's own scheme, described above.
+This covers task callbacks, event webhooks, and any alert channel pointing at your own server. Lark channels are verified by Lark's own scheme, described above. The [Call endpoint](./call-endpoint.md) step in Workflows signs its requests the same way, with your organization's secret.
 
 Deliveries follow the [Standard Webhooks](https://www.standardwebhooks.com/) specification, so you can verify with an off-the-shelf library rather than implementing our prose. Libraries exist for JavaScript, Python, Go, Ruby, Java, C#, Rust, Elixir and PHP.
 

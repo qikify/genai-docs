@@ -122,6 +122,7 @@ export default defineConfig({
             { text: 'Batch Editor', link: '/guide/batch-editor' },
             { text: 'Variable Runner', link: '/guide/variable-runner' },
             { text: 'Workflows', link: '/guide/workflows' },
+            { text: 'Call endpoint', link: '/guide/call-endpoint' },
           ],
         },
       ],

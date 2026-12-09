@@ -21,6 +21,7 @@ Each time a template runs, you see one model's result. To find out which model s
 | Keep tasks running when the main model has a problem | [Pick a backup template](#backup) | Several Edit steps |
 | Find ideas for a new collection | [Explore styles and themes](#explore) | Prompt, Variables |
 | Treat many photos the same way | [Process a batch](#batch) | Input, image tools |
+| Finish images with your own code | [Call endpoint](./call-endpoint.md) | Call endpoint |
 
 If you only need one model on one photo, a [template](./templates.md) is quicker.
 
@@ -216,7 +217,7 @@ With several photos in **Input**, a **Variables** node can hold only one row.
 | Question | Answer |
 | --- | --- |
 | Where is it? | **Workflows** in the sidebar |
-| What can I put on the canvas? | **Input**, **Reference**, **Prompt**, **Variables**, **Output**, **Generate**, **Edit**, **Remove background**, **Upscale**, **Resize**, **Face cutout**, **Depth map** |
+| What can I put on the canvas? | **Input**, **Reference**, **Prompt**, **Variables**, **Output**, **Generate**, **Edit**, **Remove background**, **Upscale**, **Resize**, **Face cutout**, **Depth map**, **Call endpoint** |
 | How many photos per run? | Up to 100 on **Input**, 10 MB each |
 | How many prompt variables? | Up to 20, with up to 100 runs in the table |
 | What does it cost? | Each step shows its credits. A step is charged each time it makes an image, so 2 photos through 2 models is 4 charges |
@@ -235,6 +236,7 @@ Images travel along the wires, from **Input** through your steps to **Output**.
 | **Generate** | Makes an image from a prompt. |
 | **Edit** | Changes an image according to a prompt. |
 | **Remove background**, **Upscale**, **Resize**, **Face cutout**, **Depth map** | Image tools. |
+| **Call endpoint** | Sends the image to your own server and carries on with the image that comes back. See [Call endpoint](./call-endpoint.md). |
 | **Output** | Collects what the run makes. One per workflow. |
 
 Each path that ends at **Output** is a branch. Each branch becomes a column in the results. If one branch fails, the others carry on, and the steps after the failed one are skipped.
@@ -276,7 +278,7 @@ With 2 or more photos, the workflow runs once for each photo.
 
 ## 4. Choose a model for each step
 
-Open **Model** on a step. The list has a search box and shows the credits for each model.
+Open **Model** on a step. The list has a search box and shows the credits for each model. [Call endpoint](./call-endpoint.md) has no model to choose: its gear holds the **Endpoint URL**.
 
 ![The model list on a Generate step, with credits for each model.](./assets/wf-03-model-picker.png)
 
@@ -386,6 +388,8 @@ A template holds one model step plus post-processing, so some paths cannot be sa
 
 ![The message that these steps cannot be saved as a template.](./assets/wf-14-template-refused.png)
 
+A [Call endpoint](./call-endpoint.md) step cannot go into a template. If your selection holds one, **Save as template** and **Convert to template** answer **A Call endpoint step can’t go into a template**.
+
 ## 10. Run a list of prompt values
 
 Use a **Variables** node to run the same workflow with different words in the prompt.
@@ -435,6 +439,9 @@ Results show one row for each run, labeled with its values.
 | Several photos and several runs can't run together. Keep one photo, or one run. | Keep one photo, or one row |
 | Only one Variables node can hold several runs. Keep one run in the others. | Keep several rows in one **Variables** node only |
 | These steps cannot be saved as a template, because templates do not support this path. | Remove fallback models, and select a path with one model step followed by supported tools |
+| A Call endpoint step can’t go into a template | Select a path without a **Call endpoint** step |
+| The address must start with https:// | Change the **Endpoint URL** of the **Call endpoint** step |
+| Your endpoint answered … and other messages about your endpoint | See [When a call fails](./call-endpoint.md#when-a-call-fails) |
 | Rate limit reached. Starting again in *N* s. | Wait. The run continues after the countdown |
 | This workflow was saved somewhere else since you opened it, so changes made here are not saved. | Reload the page before editing again |
 
@@ -457,6 +464,7 @@ Results show one row for each run, labeled with its values.
 
 Start with [Compare models or prompts](#compare) on 3 of your test photos. When you have picked a model, use [Chain steps](#chain) to finish the setup and save it as a template.
 
+- [Call endpoint](./call-endpoint.md): send an image to your own server in the middle of a workflow.
 - [Templates](./templates.md): save prompts and model settings.
 - [Variable Runner](./variable-runner.md): run a saved template with a table of values.
 - [Fallback Template](./fallback-template.md): give a template a backup.
