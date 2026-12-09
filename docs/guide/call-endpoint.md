@@ -111,7 +111,7 @@ Run it behind a public `https://` address, then enter that address with `/finish
 
 ## When a call fails
 
-The step fails and shows why. The steps after it on the same branch are skipped, and the other branches carry on. A failed call is refunded.
+The step fails and shows why. The steps after it on the same branch are skipped, and the other branches carry on.
 
 We do not call your endpoint again by ourselves. Fix the problem, then click **Retry** on the run, or **Retry failed** in the results of a batch. A retry is a new run, with a new `run_id` and `webhook-id`.
 
@@ -134,9 +134,9 @@ A redirect is not followed. It shows as its status, for example **Your endpoint 
 
 ## Price
 
-The step costs **1 credit for each image your endpoint returns**. A failed call is refunded.
+The step is free for now: it costs **no credits**, and a failed call is never charged.
 
-As with other steps, **Run selected** can reuse an earlier result of a step above the selected one, which costs 0 credits and does not call your endpoint. This happens when the address and the input image are unchanged, even if you changed your server since. To call it again, select the **Call endpoint** step itself, or use **Run all**.
+As with other steps, **Run selected** can reuse an earlier result of a step above the selected one, and then your endpoint is not called. This happens when the address and the input image are unchanged, even if you changed your server since. To call it again, select the **Call endpoint** step itself, or use **Run all**.
 
 ## Limits
 
