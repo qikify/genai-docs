@@ -392,7 +392,7 @@ app.post('/hooks/imagenhub', express.raw({ type: 'application/json' }), (req, re
   try {
     // Verify against the raw body. Parsing first and re-serializing changes the
     // bytes, and the signature is over the bytes we sent.
-    event = JSON.parse(wh.verify(req.body, req.headers));
+    event = wh.verify(req.body, req.headers);
   } catch {
     return res.sendStatus(400);
   }
