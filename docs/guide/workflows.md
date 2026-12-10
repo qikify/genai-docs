@@ -345,7 +345,7 @@ Click **History** at the top and pick a run. **Results** then shows that run wit
 
 ![Run history with the status, time, duration and credits of each run.](./assets/wf-09-run-history.png)
 
-Result images are kept for 30 days. After that a card shows **Image expired**.
+Images from a run you start in the portal are kept. Images from a run started through the API are deleted after 7 days, and its cards then show **Image expired**.
 
 ## 8. Run only part of the workflow
 
@@ -359,7 +359,7 @@ You do not have to pay for the whole canvas again after changing one step. Selec
 
 ![The selected Remove background step and the menu with Run selected, Run all and Save as template.](./assets/wf-10-run-selected-menu.png)
 
-A step above is reused when its model, settings and input images are the same as before. It runs again if you changed any of them, or if its earlier image is older than 30 days. A reused step is marked **Reused** and costs 0 credits.
+A step above is reused when its model, settings and input images are the same as before. It runs again if you changed any of them, or if its earlier image has expired. A reused step is marked **Reused** and costs 0 credits.
 
 In this example, **Remove background** was added after an **Edit** step that had already run. **Run selected** charged 4 credits for the two background removals and nothing for the edits.
 
@@ -444,8 +444,8 @@ Results show one row for each run, labeled with its values.
 | --- | --- |
 | I cannot add another **Input** or **Output** | A workflow has one of each |
 | **Run** does not become **Run selected** | Click a step to select it |
-| A step ran again when I expected it to be reused | Its model, settings or input images changed, or its earlier image is older than 30 days |
-| A past result shows **Image expired** | Images are kept for 30 days. Run the workflow again |
+| A step ran again when I expected it to be reused | Its model, settings or input images changed, or its earlier image has expired |
+| A past result shows **Image expired** | Images from an API run are deleted after 7 days. Run the workflow again |
 | I want a copy of a workflow | Use the duplicate icon in the **Workflows** list |
 
 ## Good to know

@@ -95,7 +95,7 @@ On success, the `output` field contains an array of image URLs on our CDN:
 }
 ```
 
-The URLs do not expire, but an API run's images are deleted after **30 days**. `output_expires_at` says when. From then on `output` holds `null` in their place, so download anything you want to keep.
+The URLs do not expire, but an API run's images are deleted after **7 days**. `output_expires_at` says when. From then on `output` holds `null` in their place, so download anything you want to keep.
 
 ## Showing an input image
 

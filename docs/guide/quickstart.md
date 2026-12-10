@@ -92,7 +92,7 @@ curl https://api.imagenhub.ai/api/tasks/019d29c6-a50d-7340-a521-22ef5d1a4bb6 \
 }
 ```
 
-Output URLs are CDN links that do not expire. The images behind them are deleted **30 days** after an API run, so download anything you want to keep.
+Output URLs are CDN links that do not expire. The images behind them are deleted **7 days** after an API run, so download anything you want to keep.
 
 ::: tip Prefer real-time updates?
 Use [Server-Sent Events](/guide/image-generation#streaming) instead of polling:

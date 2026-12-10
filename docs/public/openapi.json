@@ -3992,7 +3992,7 @@
               "null"
             ],
             "format": "date-time",
-            "description": "When the output images are deleted, `null` when they are kept. An API run's images are kept 30 days."
+            "description": "When the output images are deleted, `null` when they are kept. An API run's images are kept 7 days."
           },
           "thumbnail_url": {
             "type": [
