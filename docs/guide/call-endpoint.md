@@ -1,6 +1,6 @@
 # Call endpoint
 
-**Call endpoint** is a step in [Workflows](./workflows.md) that sends the current image to your own server. Your server does something with it, such as adding your watermark or running your own model, and answers with the finished image. The workflow carries on with that image.
+**Call endpoint** is a step in [Workflows](./workflows.md) that sends the current image to your own server. Your server does something with it, such as adding your watermark or resizing it, and answers with the finished image. The workflow carries on with that image.
 
 One image goes through the step like this:
 
@@ -22,7 +22,7 @@ The address must start with `https://` and be reachable from the public internet
 POST /finish HTTP/1.1
 Host: hooks.example.com
 content-type: application/json
-webhook-id: <the task's id>
+webhook-id: <the call's id>
 webhook-timestamp: <Unix timestamp>
 webhook-signature: v1,<signature>
 
@@ -38,7 +38,7 @@ The body is JSON with four fields:
 
 | Field | Contains |
 |---|---|
-| `image_url` | A link your endpoint can download the input image from. The image itself is not in the request. |
+| `image_url` | A public link your endpoint can download the input image from. The image itself is not in the request. |
 | `workflow_id` | The workflow that is running |
 | `run_id` | This run of the workflow |
 | `step_id` | The **Call endpoint** step that is calling, so one endpoint can serve several steps |
@@ -47,7 +47,7 @@ Three headers carry the signature:
 
 | Header | Contains |
 |---|---|
-| `webhook-id` | The id of the task behind this call. It stays the same for that call. |
+| `webhook-id` | An id of its own for each call |
 | `webhook-timestamp` | When the request was sent, as a Unix timestamp |
 | `webhook-signature` | One or more space-separated `v1` signatures, HMAC-SHA256 over `id.timestamp.body` |
 
@@ -64,8 +64,8 @@ The request follows the Standard Webhooks specification, as our webhooks do. See
 | Status | `200` |
 | `Content-Type` | `image/*`, such as `image/png` or `image/jpeg` |
 | Body | The bytes of the image file. Not a link, not JSON and not base64 text. |
-| Size | At most 20 MB |
-| Time | The whole answer arrives within 60 seconds |
+| Size | At most 20 MB and 100 megapixels |
+| Time | The whole answer arrives within 10 seconds of our request, the time to download the image included |
 
 We open the image before we keep it, so a file that only claims to be an image is refused.
 
@@ -122,10 +122,11 @@ A retry uses the workflow as it was in that run. If you changed the **Endpoint U
 | Message | What it means |
 |---|---|
 | Your endpoint answered *status* | The status was not `200`. If your answer is a short text, it follows the status, cut at 200 characters, for example **Your endpoint answered 401: invalid signature**. |
-| Your endpoint did not answer within 60 seconds | The image did not arrive in time. Make the work faster. |
+| Your endpoint did not answer within 10 seconds | The image did not arrive in time. Make the work faster. |
 | Your endpoint answered with *content type*, not an image | The `Content-Type` was not `image/*`, for example **text/html** from an error page or a login page. |
 | Your endpoint sent an image we could not read | The `Content-Type` said image, but the body could not be opened as one. |
 | The image is over 20 MB | Send a smaller file, for example a JPEG or a smaller size. |
+| The image is over 100 megapixels | Send an image with fewer pixels, for example 10,000 × 10,000 at most. |
 | This address is not on the public internet | The address points to `localhost` or a private network. |
 | Could not reach your endpoint | No answer came back, for example because the name was not found or the connection was refused. |
 | The address must start with https:// | You see this in the step's settings, or when the workflow is saved. |
@@ -146,6 +147,6 @@ As with other steps, **Run selected** can reuse an earlier result of a step abov
 - No automatic retry, and no fallback model.
 - One image per call, so 20 photos make 20 calls.
 - A batch calls your endpoint for at most 5 images at the same time.
-- Your answer must be at most 20 MB and arrive within 60 seconds. You cannot answer later with a callback.
+- Your answer must be at most 20 MB and 100 megapixels, and arrive within 10 seconds. You cannot answer later with a callback.
 - You cannot add your own headers or an API key to the request. Use the signature to tell that it came from us.
 - A **Call endpoint** step cannot go into a template. **Save as template** and **Convert to template** answer **A Call endpoint step can’t go into a template**.
