@@ -453,6 +453,160 @@
         }
       }
     },
+    "/models/{owner}/{name}/pricing": {
+      "get": {
+        "summary": "Get a model's price grid",
+        "description": "What one run of the model costs, in whole credits, across the settings that move\nits price (at most two, e.g. size by quality), with every other setting the price\nreads held at its default. A price moved only by an image or output size reads\nacross 1 MP and 4 MP sizes, or across its levels when it is set in tiers over the input\nimages' megapixels; a flat price has no axes and one row. Options charged\nthe same whole credits share a row. The default settings land on the model's\n`credit_cost`. These are list prices: partner discounts and runs on the\norganization's own provider key are not applied. Shown to the same callers as\n`/models/{owner}/{name}`.\n",
+        "operationId": "getModelPricing",
+        "tags": [
+          "Catalog"
+        ],
+        "security": [],
+        "parameters": [
+          {
+            "name": "owner",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "openai"
+            },
+            "description": "Owner slug (Replicate convention)"
+          },
+          {
+            "name": "name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "gpt-image-2.5-flare/edit"
+            },
+            "description": "Model name (may contain `/edit` suffix)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The model's price grid",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": [
+                        "object",
+                        "null"
+                      ],
+                      "description": "Null for a model with no price configured.",
+                      "properties": {
+                        "base": {
+                          "type": "number",
+                          "description": "The flat credits every run starts from, before rounding.",
+                          "example": 1
+                        },
+                        "axes": {
+                          "type": "array",
+                          "description": "The settings read across, at most two: the first runs down the side, the\nsecond across the top. Empty for a flat price.\n",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "kind": {
+                                "type": "string",
+                                "enum": [
+                                  "setting",
+                                  "input_image_size",
+                                  "output_size",
+                                  "input_image_megapixels"
+                                ],
+                                "description": "`setting` reads one input field at the options the form offers that\nthe price lists, other than `auto`. `input_image_size` and\n`output_size` read a size at 1 MP and 4 MP `[width, height]` sizes; an\ninput image is priced at the size a run fits it to.\n`input_image_megapixels` reads a tiered price at its levels, each\nan option `{over, up_to}` in megapixels, null for an open end.\n"
+                              },
+                              "fields": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                },
+                                "example": [
+                                  "size"
+                                ]
+                              },
+                              "options": {
+                                "type": "array",
+                                "items": {},
+                                "example": [
+                                  "1024x1024",
+                                  "1536x1024",
+                                  "1024x1536"
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        "fixed": {
+                          "type": "array",
+                          "description": "The other inputs the price reads, at the value every cell was priced at.",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "field": {
+                                "type": "string",
+                                "example": "input_images"
+                              },
+                              "value": {
+                                "example": [
+                                  [
+                                    1024,
+                                    1024
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        "rows": {
+                          "type": "array",
+                          "description": "One per price, cheapest first.",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "options": {
+                                "type": "array",
+                                "description": "The side axis' options this row's prices hold for. Empty for a flat price.",
+                                "items": {},
+                                "example": [
+                                  "1536x1024",
+                                  "1024x1536"
+                                ]
+                              },
+                              "cells": {
+                                "type": "array",
+                                "description": "Whole credits per run, one per option of the second axis (one cell without it).",
+                                "items": {
+                                  "type": "integer"
+                                },
+                                "example": [
+                                  3,
+                                  8
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "description": "Model not found"
+          }
+        }
+      }
+    },
     "/model-providers": {
       "get": {
         "summary": "List model providers",
@@ -3964,7 +4118,7 @@
               },
               "node_id": {
                 "type": "string",
-                "description": "The node of the run's workflow that made the task."
+                "description": "The step of the run's workflow that made the task, its key in the run's `nodes`. A task one of the step's fallback nodes made names the step."
               }
             }
           },
@@ -3992,7 +4146,7 @@
               "null"
             ],
             "format": "date-time",
-            "description": "When the output images are deleted, `null` when they are kept. An API run's images are kept 7 days."
+            "description": "When the output images are deleted, `null` when they are kept. An API run's images are kept 30 days."
           },
           "thumbnail_url": {
             "type": [
