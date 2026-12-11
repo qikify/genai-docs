@@ -1,6 +1,7 @@
-import { copyFile, mkdir, readdir } from 'node:fs/promises'
+import { copyFile, cp, mkdir, readdir } from 'node:fs/promises'
 import { basename, dirname, join } from 'node:path'
 import { defineConfig } from 'vitepress'
+import llmstxt from 'vitepress-plugin-llms'
 import { useSidebar } from 'vitepress-openapi'
 import { readSpec } from './read-spec'
 import { specOperations } from './spec-tags'
@@ -17,6 +18,10 @@ export default defineConfig({
   // client bundle, which Node can only resolve when the pre-render bundles it in.
   vite: {
     ssr: { noExternal: ['vitepress-openapi'] },
+    // Publishes the docs for AI agents: /llms.txt lists every page, and each page is also
+    // served as markdown at its path plus .md. An endpoint page has no markdown of its own
+    // (see [operationId].paths.ts), so agents read endpoints from /openapi.json instead.
+    plugins: [llmstxt({ ignoreFiles: [...operations.keys()].map((operationId) => `api/${operationId}.md`) })],
   },
 
   // An endpoint page has no heading of its own to take a title from: see [operationId].paths.ts.
@@ -27,12 +32,19 @@ export default defineConfig({
   // The host (DigitalOcean App Platform) serves /foo from foo/index.html but never tries
   // foo.html, so every page is also written in the folder layout VitePress prescribes for
   // such hosts: https://vitepress.dev/guide/routing#generating-clean-urls
-  async buildEnd({ outDir }) {
+  async buildEnd({ outDir, srcDir }) {
     for (const file of await readdir(outDir, { recursive: true })) {
       if (!file.endsWith('.html') || basename(file) === 'index.html' || file === '404.html') continue
       const folderIndex = join(outDir, file.slice(0, -'.html'.length), 'index.html')
       await mkdir(dirname(folderIndex), { recursive: true })
       await copyFile(join(outDir, file), folderIndex)
+    }
+
+    // A markdown page links its images as ./assets/<file>, as written in docs/, but the build
+    // only keeps renamed copies in /assets. So each assets folder is also copied as it is.
+    for (const dir of await readdir(srcDir, { recursive: true })) {
+      if (basename(dir) !== 'assets' || dir.startsWith('.vitepress') || dir.startsWith('public')) continue
+      await cp(join(srcDir, dir), join(outDir, dir), { recursive: true })
     }
   },
 
