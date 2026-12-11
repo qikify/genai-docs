@@ -157,6 +157,7 @@ export default defineConfig({
             { text: 'Overview', link: '/errors/' },
             { text: 'Insufficient credits', link: '/errors/insufficient-credits' },
             { text: 'Key limit reached', link: '/errors/key-limit-reached' },
+            { text: 'Account suspended', link: '/errors/account-suspended' },
             { text: 'Daily limit reached', link: '/errors/daily-limit-reached' },
           ],
         },
