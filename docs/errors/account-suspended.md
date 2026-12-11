@@ -11,7 +11,7 @@ ImagenHub has suspended the account, so it cannot start new runs. No task was cr
   "type": "https://docs.imagenhub.ai/errors/account-suspended",
   "title": "Account suspended",
   "status": 403,
-  "detail": "This account is suspended. Contact support@imagenhub.ai to use it again."
+  "detail": "Rejected by ImagenHub. Contact support@imagenhub.ai."
 }
 ```
 
