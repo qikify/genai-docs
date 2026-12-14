@@ -28,3 +28,5 @@ You can still sign in, and your earlier tasks stay readable.
 - `POST /batch/design/redesign`
 
 A workflow run of a suspended account starts, then fails at its first step with the same message.
+
+A task that was still waiting or running when the account was suspended fails with the same message in `error.message`, and `resource_exhausted` in `error.type`. It returns no image, and its credits go back to the account.
