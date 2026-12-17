@@ -129,7 +129,7 @@ The template's `default_inputs` are merged with your request — your values tak
 | Status | Error | Action |
 |--------|-------|--------|
 | `401` | Invalid auth | Check your API key |
-| `403` | [Insufficient credits](/errors/insufficient-credits) | Top up or raise the overage limit |
+| `403` | [Insufficient credits](/errors/insufficient-credits) | Top up or start a plan |
 | `403` | Template not accessible | Use your own or a public template |
 | `422` | Validation error | Check request body format |
 | `429` | Rate limited | Wait for `Retry-After` seconds |

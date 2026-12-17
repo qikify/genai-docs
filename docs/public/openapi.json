@@ -3391,7 +3391,7 @@
             "properties": {
               "balance": {
                 "type": "integer",
-                "description": "Credit balance when the request was made; negative while overage is in use",
+                "description": "Credit balance when the request was made; below zero when fees or a refund took more than was left",
                 "example": 3
               },
               "cost": {
@@ -3401,7 +3401,8 @@
               },
               "overage_limit": {
                 "type": "integer",
-                "description": "How far below zero the account may go; 0 when overage is off",
+                "deprecated": true,
+                "description": "Always 0. An account can no longer spend past its credits",
                 "example": 0
               }
             }

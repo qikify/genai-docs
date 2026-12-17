@@ -1,6 +1,6 @@
 # API Key Limits
 
-Each API key can have its own credit limit, so one key, such as one shop or one integration, cannot spend the whole account's balance. The account's own balance and overage still apply on top of it.
+Each API key can have its own credit limit, so one key, such as one shop or one integration, cannot spend the whole account's balance. The account's own balance still applies on top of it.
 
 ## Setting a limit
 

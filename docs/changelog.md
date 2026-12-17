@@ -4,6 +4,8 @@ All notable changes to the ImagenHub API.
 
 ## Unreleased
 
+Overage is removed as of 17 December 2026: an account can no longer spend past its credits. A run the balance cannot cover is refused with a `403` [`insufficient-credits`](/errors/insufficient-credits) problem, whose `overage_limit` is now always `0`.
+
 A task has one shape everywhere, and the keys, routes and stream messages it replaced are removed as of 30 November 2026, ahead of the 18 January 2027 date announced before. Webhooks no longer send `data.task_id`, `data.url` or `data.template_id`, and a stream handler has to listen for the `task` event. `GET /tasks/{id}` adds `steps`. See [Tasks API changes](/guide/tasks-api-changes).
 
 Removed the live/test API key distinction. There is now one kind of key, prefixed `sk_igh_`.
