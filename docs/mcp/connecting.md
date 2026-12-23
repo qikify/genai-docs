@@ -2,7 +2,11 @@
 
 The MCP server is a single endpoint. Add it to your MCP client, sign in to ImagenHub in the browser, and the client discovers the tools automatically. There is no key to copy.
 
-For clients that can't sign in, and for scripts and servers, [use an API key](#using-an-api-key) instead.
+For clients that can't sign in, and for scripts and servers, [use a personal key](#using-a-personal-key) instead.
+
+::: warning Organization keys stop working here in mid-January 2027
+If your client connects with an organization API key, see [Moving Off Organization Keys](/mcp/organization-keys).
+:::
 
 ## Endpoint
 
@@ -84,7 +88,7 @@ codex mcp login imagenhub
 
 ## Who gets which tools
 
-When you sign in, your [role](/guide/organization#roles) in the organization decides which tools the client is offered.
+Your [role](/guide/organization#roles) in the organization decides which tools the client is offered, whether you sign in or use a personal key.
 
 | Role | Tools |
 |---|---|
@@ -95,11 +99,9 @@ The workflow tools appear only where [Workflows](/guide/workflows) is available.
 
 If you switch to an organization where your role is different, reconnect the client to refresh its tool list.
 
-An API key has no role. It acts as the organization and reaches every tool.
+## Using a personal key
 
-## Using an API key
-
-Send your ImagenHub API key as a Bearer token, the same key you'd use for the [REST API](/guide/authentication):
+Send a personal API key as a Bearer token:
 
 ```
 Authorization: Bearer sk_igh_YOUR_KEY
@@ -107,7 +109,7 @@ Authorization: Bearer sk_igh_YOUR_KEY
 
 The model itself never sees the key — your MCP client stores it and attaches it to every request, so keep keys in client config, not in prompts.
 
-Need a key? An owner or admin can create one from the [dashboard](https://imagenhub.ai) under **API Keys → Create Key** — see [Creating the API Keys](/teeinblue/api-keys).
+Need a key? Every member can create one from the [dashboard](https://imagenhub.ai) under **API Keys → Create Key**. Owners and admins choose **You** under **Owned by**. The key acts as you, with your role, in the organization you created it in, and stops working when you leave that organization.
 
 ### Claude Code
 

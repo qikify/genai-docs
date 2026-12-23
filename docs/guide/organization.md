@@ -74,15 +74,16 @@ The Roles tab explains what each of the four roles is allowed to do. **Roles are
 |------|-------|-------|--------|--------|
 | **Templates** — create and edit templates | Manage | Manage | Manage | View |
 | **Generations** — run models and manage tasks | Manage | Manage | Manage | View |
-| **API keys** — issue and revoke keys | Manage | Manage | — | — |
+| **Organization API keys** — issue and revoke keys | Manage | Manage | — | — |
+| **Personal API keys** — your own keys, which act with your role | Manage | Manage | Manage | Manage |
 | **Billing** — plans, credits and payment | Manage | — | — | — |
 
 In plain terms:
 
 - **Owner** — full control, including billing. Every org keeps at least one Owner.
 - **Admin** — same as Owner, except they can't touch billing.
-- **Editor** — can build and run templates and generations, but not keys or billing.
-- **Viewer** — can look at templates and generated media, but can't create, run, or change anything.
+- **Editor** — can build and run templates and generations, but not the organization's keys or billing.
+- **Viewer** — can look at templates and generated media, but can't create, run, or change anything beyond their own personal API keys.
 
 One thing that's true for **everyone**, regardless of role: the **remaining credit balance is visible on the dashboard**. Editors and Viewers can see how much is left, they just can't top up or change the plan.
 

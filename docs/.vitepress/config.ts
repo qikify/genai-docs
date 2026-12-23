@@ -158,6 +158,7 @@ export default defineConfig({
             { text: 'Overview', link: '/mcp/' },
             { text: 'Connecting a Client', link: '/mcp/connecting' },
             { text: 'Tool Reference', link: '/mcp/tools' },
+            { text: 'Moving Off Organization Keys', link: '/mcp/organization-keys' },
           ],
         },
       ],

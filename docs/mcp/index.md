@@ -17,7 +17,9 @@ It's the same product as the [REST API](/api/) behind the scenes — the same ac
 https://api.imagenhub.ai/mcp
 ```
 
-A single MCP endpoint over Streamable HTTP. Add it to your client and sign in to ImagenHub in the browser. Clients that can't sign in, scripts and servers send an ImagenHub API key instead, the same key as the REST API. See [Connecting a Client](/mcp/connecting).
+A single MCP endpoint over Streamable HTTP. Add it to your client and sign in to ImagenHub in the browser. Clients that can't sign in, scripts and servers send a personal API key instead. See [Connecting a Client](/mcp/connecting).
+
+Organization API keys stop working on the MCP server in mid-January 2027. See [Moving Off Organization Keys](/mcp/organization-keys).
 
 ## The tools
 
