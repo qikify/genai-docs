@@ -95,7 +95,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "requestBody": {
@@ -174,7 +174,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "responses": {
@@ -218,7 +218,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "requestBody": {
@@ -390,7 +390,7 @@
     "/models/{owner}/{name}": {
       "get": {
         "summary": "Get a model",
-        "description": "Canonical lookup using the (owner, name) pair. Same response shape as\n`/models/{aiModel}`. Model names may contain a `/edit` variant suffix,\nwhich is captured as part of `{name}` (e.g. `/models/openai/gpt-image-1/edit`).\nHidden models are excluded by default. Set `include_hidden=1` with a JWT\nsession or API key to include them, regardless of member role. Organization\nallowlists still apply and deleted models are never returned.\n",
+        "description": "Canonical lookup using the (owner, name) pair. Same response shape as\n`/models/{aiModel}`. Model names may contain a `/edit` variant suffix,\nwhich is captured as part of `{name}` (e.g. `/models/openai/gpt-image-1/edit`).\nHidden models are excluded by default. Set `include_hidden=1` with a portal\nsession or API key to include them, regardless of member role. Organization\nallowlists still apply and deleted models are never returned.\n",
         "operationId": "getModelByOwnerAndName",
         "tags": [
           "Catalog"
@@ -671,7 +671,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "requestBody": {
@@ -898,7 +898,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "requestBody": {
@@ -955,7 +955,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "requestBody": {
@@ -1012,7 +1012,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "requestBody": {
@@ -1073,7 +1073,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "responses": {
@@ -1109,7 +1109,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -1301,7 +1301,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -1354,7 +1354,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -1414,7 +1414,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -1463,7 +1463,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -1609,7 +1609,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "requestBody": {
@@ -1761,7 +1761,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -1815,7 +1815,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -1968,7 +1968,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2012,7 +2012,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2061,7 +2061,7 @@
     "/templates/{template}/lock": {
       "put": {
         "summary": "Lock template",
-        "description": "Lock a template against every change until it is unlocked, so a template\nthat is running cannot change by mistake. While it is locked, an update, a\ndelete, a revert, and naming or deleting a version are all refused with\n403, the owner's and admin's included. It still runs, and it can still be\nduplicated or made into a new template from a version.\n\nLocking stores no version. Locking a locked template keeps the time it was\nfirst locked. Members need the owner or admin role; an API key may lock.\n\nTakes no request body.\n",
+        "description": "Lock a template against every change until it is unlocked, so a template\nthat is running cannot change by mistake. While it is locked, an update, a\ndelete, a revert, and naming or deleting a version are all refused with\n403, the owner's and admin's included. It still runs, and it can still be\nduplicated or made into a new template from a version.\n\nLocking stores no version. Locking a locked template keeps the time it was\nfirst locked. Members need the owner or admin role, as does a personal API key's member; an organization API key may lock.\n\nTakes no request body.\n",
         "operationId": "lockTemplate",
         "tags": [
           "Templates"
@@ -2071,7 +2071,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2118,7 +2118,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2167,7 +2167,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2266,7 +2266,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2341,7 +2341,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2418,7 +2418,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2461,7 +2461,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2516,7 +2516,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2629,7 +2629,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "responses": {
@@ -2668,7 +2668,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "requestBody": {
@@ -2729,7 +2729,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -2805,7 +2805,7 @@
             "apiKeyAuth": []
           },
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -3245,7 +3245,7 @@
         ],
         "security": [
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "responses": {
@@ -3286,7 +3286,7 @@
         ],
         "security": [
           {
-            "jwtAuth": []
+            "portalSession": []
           }
         ],
         "parameters": [
@@ -3473,13 +3473,13 @@
       "apiKeyAuth": {
         "type": "http",
         "scheme": "bearer",
-        "description": "API key (sk_igh_...) obtained from the dashboard"
+        "description": "API key (sk_igh_...) obtained from the dashboard. An organization key acts as\nthe organization, with no role. A personal key acts as the member who made\nit, with the role they hold on the organization, so it reaches what that role\nreaches and no more.\n"
       },
-      "jwtAuth": {
-        "type": "http",
-        "scheme": "bearer",
-        "bearerFormat": "JWT",
-        "description": "JWT token obtained from /auth/login"
+      "portalSession": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "imagenhub-session",
+        "description": "The portal's session cookie, set by POST /api/auth/login, POST /api/auth/email-code/verify or a Google sign-in"
       }
     },
     "parameters": {
@@ -4171,7 +4171,7 @@
               "null"
             ],
             "format": "uri",
-            "description": "A small preview of the output, for grids, `null` until it is made."
+            "description": "A small preview of the output, for grids, `null` until it is made and once the output is deleted."
           },
           "error": {
             "type": [
