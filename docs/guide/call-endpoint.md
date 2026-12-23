@@ -146,7 +146,7 @@ As with other steps, **Run selected** can reuse an earlier result of a step abov
 - Redirects are not followed.
 - No automatic retry, and no fallback model.
 - One image per call, so 20 photos make 20 calls.
-- A batch calls your endpoint for at most 5 images at the same time.
+- No limit on calls at the same time. A batch of 100 photos can reach your endpoint as up to 100 calls within seconds.
 - Your answer must be at most 20 MB and 100 megapixels, and arrive within 10 seconds. You cannot answer later with a callback.
 - You cannot add your own headers or an API key to the request. Use the signature to tell that it came from us.
 - A **Call endpoint** step cannot go into a template. **Save as template** and **Convert to template** answer **A Call endpoint step can’t go into a template**.
