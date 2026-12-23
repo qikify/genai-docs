@@ -23,14 +23,15 @@ Organization API keys stop working on the MCP server in mid-January 2027. See [M
 
 ## The tools
 
-| Tool | What it does |
-|---|---|
-| `list-templates` | Browse the templates available to the account |
-| `get-template` | Inspect one template's inputs and prompt variables |
-| `list-models` | List models and their input schemas |
-| `generate-image` | Start a generation from a template or model |
-| `get-task` | Poll a generation for status and output images |
-| `list-tasks` | Review past generations |
+| Group | What an agent can do | Tools |
+|---|---|---|
+| [Templates](/mcp/tools#templates) | Find, read, create and edit templates | `list-templates`, `get-template`, `create-template`, `update-template` |
+| [Models](/mcp/tools#models) | Look up models, their inputs and what changed | `list-models`, `list-model-news` |
+| [Image uploads](/mcp/tools#image-uploads) | Host a local image to use as an input | `create-upload-url`, `confirm-upload` |
+| [Generations](/mcp/tools#generations) | Generate images and read the results | `generate-image`, `get-task`, `list-tasks` |
+| [Print designs](/mcp/tools#print-designs) | Turn a product photo into a print-ready design | `get-design-options`, `clone-design`, `redesign-design`, `locate-design` |
+| [Workflows](/mcp/tools#workflows) | Build and run workflows of several steps | `list-node-types`, `list-workflows`, `get-workflow`, `create-workflow`, `update-workflow`, `run-workflow`, `get-run`, `list-runs`, `cancel-run`, `retry-run` |
+| [Credits and analytics](/mcp/tools#credits-and-analytics) | Check credits and usage | `get-credits`, `get-credit-usage`, `get-analytics` |
 
 ## Typical workflow
 
