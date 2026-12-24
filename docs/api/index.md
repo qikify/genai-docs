@@ -10,12 +10,13 @@ https://api.imagenhub.ai/api
 
 ## Authentication
 
-Most endpoints require one of:
+Send your API key with every request:
 
-| Method | Header | Use case |
-|--------|--------|----------|
-| API Key | `Authorization: Bearer sk_igh_...` | Programmatic access, processing, analytics |
-| JWT | `Authorization: Bearer eyJhbG...` | Dashboard operations, templates, key management |
+```
+Authorization: Bearer sk_igh_YOUR_KEY
+```
+
+An endpoint that lists only the portal's session cookie works only in the dashboard. See [Authentication](/guide/authentication).
 
 Some catalog endpoints (`/models`, `/model-providers`) are public and require no authentication.
 
@@ -61,13 +62,11 @@ Refusals that need more than a status code come back as a problem details object
 
 ## Rate limit headers
 
-Included on every authenticated response:
+Included on responses to organizations on the Free plan:
 
 ```
 X-RateLimit-Limit-Minute: 60
 X-RateLimit-Remaining-Minute: 55
-X-Credits-Used: 150.50
-X-Credits-Remaining: 849.50
 ```
 
 ## Endpoints

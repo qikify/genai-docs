@@ -12,7 +12,7 @@ sk_igh_abc123...
 
 ## 2. Test your key
 
-Verify your key works and check your credit balance:
+Verify your key works:
 
 ```bash
 curl https://api.imagenhub.ai/api/ping \
@@ -31,6 +31,8 @@ curl https://api.imagenhub.ai/api/ping \
   "user": { "tier": "paid" }
 }
 ```
+
+The credit figures are this key's own [limit](/guide/api-key-limits), not your organization's balance. They are `null` for a key without a limit.
 
 ## 3. Browse available models
 
@@ -103,6 +105,6 @@ GET /tasks/{id}/stream
 
 ## Next steps
 
-- [Authentication](/guide/authentication) — Learn about API keys and JWT tokens
+- [Authentication](/guide/authentication) — What an API key can reach
 - [Image Generation](/guide/image-generation) — Polling, streaming, error handling
 - [Templates](/guide/templates) — Save and reuse generation presets

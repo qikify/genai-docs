@@ -28,6 +28,6 @@ Every request is routed to an AI provider, processed, and the generated images a
 ## Next steps
 
 - [Quickstart](/guide/quickstart) — Generate your first image in under 5 minutes
-- [Authentication](/guide/authentication) — API keys, JWT tokens, and OAuth
+- [Authentication](/guide/authentication) — API keys and what they can reach
 - [Models & Providers](/guide/models-and-providers) — Browse the model catalog
 - [API Reference](/api/) — Full endpoint documentation

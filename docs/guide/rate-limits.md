@@ -78,9 +78,6 @@ When using [your own provider keys](/guide/byok), the cost to the provider is ch
 
 ## Checking your balance
 
-Use the `/ping` endpoint to check your current credit status:
+Your organization's balance is on the dashboard, where every member can see it. An API key can't read it over REST: the credit figures in [`/ping`](/guide/api-key-limits#checking-a-key) are that key's own limit.
 
-```bash
-curl https://api.imagenhub.ai/api/ping \
-  -H "Authorization: Bearer sk_igh_YOUR_KEY"
-```
+To act on it from your own system, don't poll. Set a warning level and have us [call your server when the balance falls below it](/guide/webhooks#know-before-your-credits-run-out).

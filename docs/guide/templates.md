@@ -22,24 +22,26 @@ When you call `/process` with a `template_id`, the template's defaults are merge
 
 ```bash
 curl https://api.imagenhub.ai/api/templates \
-  -H "Authorization: Bearer JWT_TOKEN"
+  -H "Authorization: Bearer sk_igh_YOUR_KEY"
 ```
 
 Returns your private templates plus all public templates. Supports pagination and search:
 
 ```bash
 # Search by name
-curl "https://api.imagenhub.ai/api/templates?s=product photo"
+curl "https://api.imagenhub.ai/api/templates?s=product%20photo" \
+  -H "Authorization: Bearer sk_igh_YOUR_KEY"
 
 # Page 2
-curl "https://api.imagenhub.ai/api/templates?page=2"
+curl "https://api.imagenhub.ai/api/templates?page=2" \
+  -H "Authorization: Bearer sk_igh_YOUR_KEY"
 ```
 
 ## Get a template
 
 ```bash
 curl https://api.imagenhub.ai/api/templates/019d29c5-9663-71c4-b698-9cbf898948d4 \
-  -H "Authorization: Bearer JWT_TOKEN"
+  -H "Authorization: Bearer sk_igh_YOUR_KEY"
 ```
 
 ## Use a template

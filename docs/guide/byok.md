@@ -4,7 +4,7 @@ ImagenHub supports BYOK (Bring Your Own Keys) — store your own provider API ke
 
 ## How BYOK works
 
-1. You store an encrypted provider key via the API
+1. You store a provider key in the dashboard, where it is encrypted
 2. When you submit a generation request, ImagenHub checks for your key first
 3. If found, your key is used for the provider call
 4. If not, ImagenHub's system key is used and credits are deducted
@@ -17,38 +17,11 @@ ImagenHub supports BYOK (Bring Your Own Keys) — store your own provider API ke
 
 ## Storing a provider key
 
-Provider key management uses JWT authentication (not API key auth):
+An owner or admin stores provider keys in the [dashboard](https://imagenhub.ai), under **Provider Keys**. The API does not manage them.
 
-```bash
-# Store your OpenAI key
-curl -X POST https://api.imagenhub.ai/api/provider-keys \
-  -H "Authorization: Bearer JWT_TOKEN" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "provider_id": 1,
-    "key": "sk-proj-YOUR_OPENAI_KEY"
-  }'
-```
+One key per organization per provider. Storing a new key for the same provider replaces the previous one.
 
-One key per user per provider. Storing a new key for the same provider replaces the previous one.
-
-## Listing provider keys
-
-```bash
-curl https://api.imagenhub.ai/api/provider-keys \
-  -H "Authorization: Bearer JWT_TOKEN"
-```
-
-Keys are returned **masked** — you'll see `sk-proj-...abc` but never the full key.
-
-## Removing a provider key
-
-```bash
-curl -X DELETE https://api.imagenhub.ai/api/provider-keys/1 \
-  -H "Authorization: Bearer JWT_TOKEN"
-```
-
-Soft-deleted — the key is deactivated but preserved for audit purposes.
+Stored keys are shown **masked**, such as `sk-proj-...abc`, and never in full. Removing a key stops new generations from using it.
 
 ## Security
 

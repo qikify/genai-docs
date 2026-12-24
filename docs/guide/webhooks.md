@@ -4,7 +4,7 @@ ImagenHub can POST to a URL you own instead of making you poll. Three different 
 
 - **Task callbacks** tell you one generation finished. They answer a request you made, and they go to the URL that request nominated.
 - **Event webhooks** tell you something happened in your organization, such as a template being created or a generation finishing. They go to the **event webhooks** you add, each to the events it ticked.
-- **Account alerts** tell you something is wrong with your account that will keep generations failing until you act. Nobody asked for these; they arrive because a problem started. They go to the **alert channels** you configure, and an account can have several.
+- **Account alerts** tell you something is wrong with your account that keeps generations failing until you act, or soon will, such as credits running low. Nobody asked for these; they arrive because a problem started. They go to the **alert channels** you configure, and an account can have several.
 
 All three are retried on the same schedule, and whatever reaches your own server carries the same envelope and the same kind of signature, so one receiver can handle them all.
 
@@ -211,6 +211,35 @@ A channel's kind is fixed when you create it, because it decides the body format
 
 If you configured account alerts before channels existed, your previous setup was carried over as a single HTTP endpoint channel named **Default endpoint**, pointing at the same URL with the same events and sending byte-identical bodies.
 
+### Know before your credits run out
+
+Use this instead of checking the balance on a schedule:
+
+1. Under **Organization → General → Low balance warning**, an owner or admin sets the level. An organization on a plan starts at 100 credits, which a busy store can spend within an hour, so pick a figure that leaves you time to top up. `0` switches the warning off.
+2. Under **Alerts → New channel**, choose **HTTP endpoint**, enter your URL and tick **Your credits run low**.
+
+When the balance falls below the level, your server receives one `credits.low` event:
+
+```json
+{
+  "id": "evt_5b8f0c36-2d17-4e9a-9c44-6a1e7f3d2b90",
+  "type": "credits.low",
+  "occurred_at": "2026-12-24T03:12:40+00:00",
+  "alert_key": "credits_low",
+  "opened_at": "2026-12-24T03:12:40+00:00",
+  "resolved_at": null,
+  "data": {
+    "balance": 9988,
+    "threshold": 10000,
+    "url": "https://app.imagenhub.ai/subscription"
+  }
+}
+```
+
+It is not repeated while the balance stays low. Once a top-up or a new billing period brings the balance back to the level, the same `alert_key` arrives again with `resolved_at` filled in.
+
+Owners and admins also get the warning by email, with or without a channel.
+
 ### What you can subscribe to
 
 | Event | Reports | What clears it |
@@ -219,6 +248,7 @@ If you configured account alerts before channels existed, your previous setup wa
 | `provider_key.insufficient_funds` | Your own key for a provider has no funds left, so generations routed there fail. | Topping up that provider account. Clears on the first generation that succeeds with the key. |
 | `provider_key.invalid` | Your own key for a provider was rejected as invalid. | Replacing the key in the portal. Clears on the first generation that succeeds with it. |
 | `credits.exhausted` | A generation was refused because your ImagenHub balance could not cover it. | Buying credits, or waiting for the monthly quota to renew. Clears on the next generation that is charged successfully. |
+| `credits.low` | Your balance fell below your [warning level](#know-before-your-credits-run-out). Generations still run. | A top-up or a new billing period that brings the balance back to the level. |
 
 `task.succeeded` is deliberately not offered on a channel. Delivering the result of a working generation is what task callbacks and event webhooks are for, and a destination subscribed to it would be receiving a transcript rather than an alert.
 
@@ -230,7 +260,7 @@ The two are separate, and configuring one has no effect on the other. A task cal
 
 Configure both and one failed generation produces two deliveries with two different event ids. Correlate them on `data.id`.
 
-The alert carries the task callback payload exactly as shown above, so `task.failed` means one thing however it reached you. Unlike the three account conditions, it has no `alert_key`, `opened_at` or `resolved_at`, because there is nothing to pair it with.
+The alert carries the task callback payload exactly as shown above, so `task.failed` means one thing however it reached you. Unlike the account conditions, it has no `alert_key`, `opened_at` or `resolved_at`, because there is nothing to pair it with.
 
 Two further differences from a callback, both deliberate:
 
@@ -249,7 +279,7 @@ An account condition uses the same envelope as a task callback, `id`, `type`, `o
 
 Branch on `type` as you already do: `task.*` carries the task payload, anything else carries this one.
 
-`data` carries `provider` and `url` on the two provider key conditions, and `balance` and `url` on `credits.exhausted`. `url` always points at the page in the portal where you fix it.
+`data` carries `provider` and `url` on the two provider key conditions, `balance` and `url` on `credits.exhausted`, and `balance`, `threshold` and `url` on `credits.low`. `url` always points at the page in the portal where you fix it.
 
 ### The firing and recovered pair
 
@@ -312,7 +342,7 @@ Deduplicate on `webhook-id`, which identifies one delivery and stays stable acro
 
 ### Two things worth knowing
 
-**You are only told about problems a channel asked for.** An account with no channels receives nothing.
+**You are only told about problems a channel asked for.** An account with no channels receives no alerts, except the `credits.low` email to its owners and admins.
 
 **A recovery only follows an alarm.** If a condition starts and clears before we ever told you, because no channel was subscribed at the time, you get neither event rather than a lone recovery.
 

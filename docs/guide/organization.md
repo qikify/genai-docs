@@ -87,6 +87,8 @@ In plain terms:
 
 One thing that's true for **everyone**, regardless of role: the **remaining credit balance is visible on the dashboard**. Editors and Viewers can see how much is left, they just can't top up or change the plan.
 
+Owners and Admins also choose when to be warned that credits are running low, under **Organization → General → Low balance warning**. See [Know before your credits run out](./webhooks.md#know-before-your-credits-run-out).
+
 ## Good to know
 
 A few common questions:
