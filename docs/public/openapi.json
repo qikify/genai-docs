@@ -2616,6 +2616,647 @@
         }
       }
     },
+    "/workflows": {
+      "get": {
+        "summary": "List workflows",
+        "description": "Returns your workflows, each as `GET /workflows/{workflow}` returns it. Search with `s`, sort with `sort_by` and `sort_direction`, and keep only workflows that use any of the models in `model_id`, a comma list of model ids.\n\nPages go by cursor: pass `meta.next_cursor` back as `cursor` for the next page. There is no total.\n",
+        "operationId": "listWorkflows",
+        "tags": [
+          "Workflows"
+        ],
+        "security": [
+          {
+            "apiKeyAuth": []
+          },
+          {
+            "jwtAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "s",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 255
+            },
+            "description": "Only workflows whose name matches."
+          },
+          {
+            "name": "model_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Only workflows with a step on any of these model ids, comma separated.",
+            "example": "12,40"
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "updated_at",
+                "created_at",
+                "name"
+              ]
+            },
+            "description": "Sort field"
+          },
+          {
+            "name": "sort_direction",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "asc",
+                "desc"
+              ]
+            },
+            "description": "Sort direction"
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 15
+            },
+            "description": "Workflows per page"
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "`meta.next_cursor` of the page before. Leave it out for the first page."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One page of workflows",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "data",
+                    "links",
+                    "meta"
+                  ],
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Workflow"
+                      }
+                    },
+                    "links": {
+                      "$ref": "#/components/schemas/CursorPaginationLinks"
+                    },
+                    "meta": {
+                      "$ref": "#/components/schemas/CursorPaginationMeta"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Workflows are not in use for this organization"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "description": "The API key's role may not read tasks"
+          },
+          "422": {
+            "description": "A query parameter or the page size is out of range"
+          }
+        }
+      }
+    },
+    "/workflows/{workflow}": {
+      "get": {
+        "summary": "Get a workflow",
+        "description": "Returns the workflow as it is saved now. A run uses the workflow as it was last saved when the run started: saving it again later changes no run already started.\n",
+        "operationId": "getWorkflow",
+        "tags": [
+          "Workflows"
+        ],
+        "security": [
+          {
+            "apiKeyAuth": []
+          },
+          {
+            "jwtAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/WorkflowPath"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The workflow",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "data"
+                  ],
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/Workflow"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Workflows are not in use for this organization"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "description": "The API key's role may not read tasks"
+          },
+          "404": {
+            "description": "No such workflow, or it belongs to another organization"
+          }
+        }
+      }
+    },
+    "/workflows/{workflow}/runs": {
+      "post": {
+        "summary": "Run a workflow",
+        "description": "Starts a run of the workflow and answers at once with the run, as `running`. Its steps start in the background and charge credits as they go; read the run with `GET /runs/{run}`, or give a `webhook_url` and be told when it ends.\n\nA run uses the workflow as it was last saved. Saving it again later changes no run already started.\n\n**Images.** Send `images` to run the workflow on photos of your own, in place of the ones saved on its Input. All of them go into one run, held by the Input in the order you send them, so a step wired to the Input gets them all. To get one run for each photo, start one run for each photo. A photo is an `https` URL, or the `path` of an image you uploaded with `POST /images` or `POST /images/confirm`. Send one photo as a list of one. A run that gives a model more photos than it takes is refused with `422`, naming the model and how many it takes, such as `MAI-Image 2.6 Edit takes up to 5 images in Images, and this run gives it 6.` A model whose field sets no limit takes any number, as it does through `POST /process`. The images of a run started with an API key are kept 7 days, as those of a task are, and then deleted.\n\nSend no `images` and the run uses the run saved on the Input, which must hold exactly one. A workflow saved with several runs on its Input, or none, is refused with `422` until you send `images`.\n\n**Variables.** `variables` fill the `{{names}}` of a prompt, and only a workflow that has a Variables node wired to that prompt takes them. For any other workflow they are ignored. The row replaces the one saved on the Variables node.\n\n**Callback.** With a `webhook_url`, the end of the run, succeeded or failed, is posted to it once (see the `workflowRunEnded` webhook below). Without one nothing is posted, whatever default endpoint your organization has. A run you cancel posts nothing.\n\n**Metadata.** `metadata` is kept with the run and with the task of every step, comes back on the run and in the callback, and can be filtered on in `GET /tasks`, as for `POST /process`.\n\nCredits are charged at the normal price of each model, as for `POST /process`. A step the balance cannot pay for fails with the reason on the run; this request itself does not answer `403` for credits.\n",
+        "operationId": "startRun",
+        "tags": [
+          "Workflows"
+        ],
+        "security": [
+          {
+            "apiKeyAuth": []
+          },
+          {
+            "jwtAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/WorkflowPath"
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "images": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "The photos the Input holds for this run, each an `https` URL or the storage key of an image your organization may use, such as the `path` an upload answers with. All of them are in the one run.\n",
+                    "example": [
+                      "https://example.com/first.png",
+                      "u/org_7f3a/in/second.png"
+                    ]
+                  },
+                  "variables": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "description": "The row a Variables node holds for this run, as name to value.",
+                    "example": {
+                      "style": "watercolor"
+                    }
+                  },
+                  "node_ids": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Run only these nodes and what they need, which must be nodes of the workflow."
+                  },
+                  "webhook_url": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "format": "uri",
+                    "maxLength": 2048,
+                    "description": "Where the end of the run is posted, once. An `https` URL, with no credentials in it. `null` or left out posts nothing.",
+                    "example": "https://partner.example.com/hooks/runs"
+                  },
+                  "metadata": {
+                    "type": [
+                      "object",
+                      "null"
+                    ],
+                    "maxProperties": 25,
+                    "additionalProperties": {
+                      "type": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "null"
+                      ],
+                      "maxLength": 500
+                    },
+                    "description": "Up to 25 labels of your own, each a scalar (a string up to 500 characters, a number, a boolean or `null`). Sent back as given.",
+                    "example": {
+                      "campaign_id": "cmp_9921",
+                      "upload_id": "up_1"
+                    }
+                  },
+                  "batch_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "Groups runs that belong together, as the runs of one batch. Left out, the run starts a batch of its own."
+                  },
+                  "batch_index": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 32767,
+                    "description": "The run's place in its batch."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "The run as it stands, `running`, or already ended when its steps were quick",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "data"
+                  ],
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/Run"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Workflows are not in use for this organization"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "description": "The API key's role may not start tasks"
+          },
+          "404": {
+            "description": "No such workflow, or it belongs to another organization"
+          },
+          "422": {
+            "description": "Nothing was started. `errors` names what to fix, keyed by the field, or `nodes.<node id>` for a node of the workflow that cannot run, or `workflow` for the workflow as a whole. Among them: an image that is neither an `https` URL nor an image your organization may use (`images.0`), an upload that is no longer there (`images`), a `webhook_url` that is not accepted, `metadata` over its limits, a run that gives a model more images than it takes, and a workflow with no Output, with several or no runs on its Input while `images` is not sent, or with a step that has no model.\n",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string"
+                    },
+                    "errors": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "message": "Add an image to this Input.",
+                  "errors": {
+                    "nodes.in": [
+                      "Add an image to this Input."
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          }
+        }
+      }
+    },
+    "/runs": {
+      "get": {
+        "summary": "List the runs of a workflow",
+        "description": "Returns the runs of one workflow, newest first, each as `GET /runs/{run}` returns it. A workflow that does not exist, or is another organization's, has no runs of yours: an empty page, not a `404`.\n\nPages go by cursor: pass `meta.next_cursor` back as `cursor` for the next page. There is no total.\n",
+        "operationId": "listRuns",
+        "tags": [
+          "Workflows"
+        ],
+        "security": [
+          {
+            "apiKeyAuth": []
+          },
+          {
+            "jwtAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "workflow_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "description": "The workflow whose runs to list."
+          },
+          {
+            "name": "batch_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "description": "Only the runs of this batch."
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 15
+            },
+            "description": "Runs per page"
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "`meta.next_cursor` of the page before. Leave it out for the first page."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One page of runs",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "data",
+                    "links",
+                    "meta"
+                  ],
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Run"
+                      }
+                    },
+                    "links": {
+                      "$ref": "#/components/schemas/CursorPaginationLinks"
+                    },
+                    "meta": {
+                      "$ref": "#/components/schemas/CursorPaginationMeta"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Workflows are not in use for this organization"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "description": "The API key's role may not read tasks"
+          },
+          "422": {
+            "description": "`workflow_id` is missing or not a UUID, or the page size is out of range"
+          }
+        }
+      }
+    },
+    "/runs/{run}": {
+      "get": {
+        "summary": "Get a run",
+        "description": "Returns the run as it stands. Poll it until `status` is `succeeded`, `failed` or `cancelled`, or have the end posted to your `webhook_url`.\n\n`output` lists the final images, each once, in the order the workflow's Outputs hold them, and is `[]` until an Output has succeeded. Each node's own images are under `nodes`.\n",
+        "operationId": "getRun",
+        "tags": [
+          "Workflows"
+        ],
+        "security": [
+          {
+            "apiKeyAuth": []
+          },
+          {
+            "jwtAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/RunPath"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The run",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "data"
+                  ],
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/Run"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Workflows are not in use for this organization"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "description": "The API key's role may not read tasks"
+          },
+          "404": {
+            "description": "No such run, or it belongs to another organization"
+          }
+        }
+      }
+    },
+    "/runs/{run}/cancel": {
+      "post": {
+        "summary": "Cancel a run",
+        "description": "Ends a run that is still `running` as `cancelled`, and skips the steps still waiting. A step already running goes on to its end, since no provider call can be called back: its task finishes and is paid, and its result shows on the run. Nothing new starts. A cancelled run posts nothing to its `webhook_url`.\n",
+        "operationId": "cancelRun",
+        "tags": [
+          "Workflows"
+        ],
+        "security": [
+          {
+            "apiKeyAuth": []
+          },
+          {
+            "jwtAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/RunPath"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The run, cancelled",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "data"
+                  ],
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/Run"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Workflows are not in use for this organization"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "description": "The API key's role may not start tasks"
+          },
+          "404": {
+            "description": "No such run, or it belongs to another organization"
+          },
+          "409": {
+            "description": "The run has already ended"
+          }
+        }
+      }
+    },
+    "/runs/{run}/retry": {
+      "post": {
+        "summary": "Try a run again",
+        "description": "Starts a new run from one that failed or was cancelled, on the workflow, images, `webhook_url` and `metadata` that run had, whatever the workflow holds now. Only what did not deliver runs again: the steps that succeeded are carried over at no charge, and the rest are charged as in any run. The new run names the old one in `retry_of`.\n",
+        "operationId": "retryRun",
+        "tags": [
+          "Workflows"
+        ],
+        "security": [
+          {
+            "apiKeyAuth": []
+          },
+          {
+            "jwtAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/RunPath"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "The new run",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "data"
+                  ],
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/Run"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Workflows are not in use for this organization"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "description": "The API key's role may not start tasks"
+          },
+          "404": {
+            "description": "No such run, or it belongs to another organization"
+          },
+          "409": {
+            "description": "The run is still running or has succeeded, or a step of a cancelled run is still running. Wait for it to end, then try again"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          }
+        }
+      }
+    },
     "/categories": {
       "get": {
         "summary": "List categories",
@@ -3466,6 +4107,114 @@
           }
         }
       }
+    },
+    "workflowRunEnded": {
+      "post": {
+        "summary": "Workflow run ended (sent by us, to you)",
+        "description": "Sent to the `webhook_url` you gave when you started the run, once, when the run ends as `succeeded` or `failed`. A run you cancel posts nothing, and a run started without a `webhook_url` posts nothing. You do not implement a path here: this is the request we make to the URL you gave.\n\nIt is signed, retried and deduplicated exactly as the `taskCompleted` webhook above, with the secret of your organization: verify it the same way, and treat `webhook-id` as an idempotency key.\n\n`data` is the run, as `GET /runs/{run}` returns it, at the moment it ended, with the `metadata` you sent and `output` holding the final images. It stays as sent through every retry; read `GET /runs/{run}` for the current state.\n\nOrganizations that subscribe a webhook to `workflow_run.succeeded` or `workflow_run.failed` get the same body.\n",
+        "operationId": "workflowRunEndedWebhook",
+        "tags": [
+          "Webhooks"
+        ],
+        "parameters": [
+          {
+            "name": "webhook-id",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Unique per event and stable across retries. Use it to deduplicate.",
+            "example": "evt_0193a8f1-7c2e-4d5a-9f01-3b8e1a4c9d22"
+          },
+          {
+            "name": "webhook-timestamp",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Unix seconds at which this attempt was signed.",
+            "example": "1755061200"
+          },
+          {
+            "name": "webhook-signature",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "One or more space-separated `v1,<base64>` signatures.",
+            "example": "v1,K5oZfzN95Z9UVu1EsfQmfVNQhnkZ2pj9o9NDN/H/pI4="
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "description": "Same value as the `webhook-id` header."
+                  },
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "workflow_run.succeeded",
+                      "workflow_run.failed"
+                    ],
+                    "description": "Branch on this. More types may be added later."
+                  },
+                  "occurred_at": {
+                    "type": "string",
+                    "format": "date-time",
+                    "description": "When the run ended, not when this attempt was sent."
+                  },
+                  "data": {
+                    "$ref": "#/components/schemas/Run"
+                  }
+                }
+              },
+              "example": {
+                "id": "evt_0193a8f1-7c2e-4d5a-9f01-3b8e1a4c9d22",
+                "type": "workflow_run.succeeded",
+                "occurred_at": "2026-12-16T05:14:22+00:00",
+                "data": {
+                  "id": "019e0000-1111-7222-8333-944455556666",
+                  "workflow": {
+                    "id": "019dffff-0000-7000-8000-000000000001",
+                    "name": "Two pets in one portrait"
+                  },
+                  "retry_of": null,
+                  "batch_id": "019e0000-1111-7222-8333-944455556666",
+                  "batch_index": null,
+                  "variables": {},
+                  "metadata": {
+                    "campaign_id": "cmp_9921"
+                  },
+                  "status": "succeeded",
+                  "error": null,
+                  "credits": 6,
+                  "output": [
+                    "https://cdn.imagenhub.ai/u/org_7f3a/out/0.png"
+                  ],
+                  "created_at": "2026-12-16T05:14:10Z",
+                  "ended_at": "2026-12-16T05:14:22Z",
+                  "nodes": {},
+                  "edges": []
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "2xx": {
+            "description": "Any 2xx marks the delivery as landed and stops the retries."
+          }
+        }
+      }
     }
   },
   "components": {
@@ -3502,6 +4251,26 @@
           "format": "uuid"
         },
         "description": "Template version UUID"
+      },
+      "WorkflowPath": {
+        "name": "workflow",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "description": "Workflow UUID"
+      },
+      "RunPath": {
+        "name": "run",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "description": "Run UUID"
       }
     },
     "schemas": {
@@ -5181,6 +5950,596 @@
           },
           "updated_at": {
             "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "Workflow": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "version",
+          "nodes",
+          "edges",
+          "steps_count",
+          "locked_at",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "integer",
+            "description": "Goes up by one with every save."
+          },
+          "nodes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/WorkflowNode"
+            }
+          },
+          "edges": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/WorkflowEdge"
+            }
+          },
+          "steps_count": {
+            "type": "integer",
+            "description": "How many of the nodes are model steps, not counting a step that only stands in when another fails."
+          },
+          "locked_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time",
+            "description": "When the workflow was locked against edits, `null` when it is not."
+          },
+          "created_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          }
+        }
+      },
+      "WorkflowNode": {
+        "type": "object",
+        "description": "One box of the workflow. Which keys follow `position` depends on `type`: an `input` node holds `runs` and `run_urls`, a `reference` node `images` and `image_urls`, a `prompt` node `text` and `inline`, a `variables` node `rows`, an `output` node nothing more, and every other type is a model step holding `models`.\n",
+        "required": [
+          "id",
+          "type",
+          "name",
+          "position"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "description": "`input`, `reference`, `prompt`, `variables`, `output`, or the kind of model step, such as `edit`."
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "position": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            }
+          },
+          "runs": {
+            "type": "array",
+            "maxItems": 100,
+            "items": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            },
+            "description": "On `input`. Its runs, each the stored keys or URLs of the photos one run is given together. `[[\"a.png\"], [\"b.png\", \"c.png\"]]` is two runs, the second on two photos. Whether a run's photos fit its models is checked when it starts, not when it is saved.",
+            "example": [
+              [
+                "u/org_7f3a/workflows/a.png"
+              ],
+              [
+                "u/org_7f3a/workflows/b.png",
+                "https://example.com/c.png"
+              ]
+            ]
+          },
+          "run_urls": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "description": "On `input`, in answers only. A link to each photo of `runs`, in the same shape. A save ignores it."
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "On `reference`. The stored keys or URLs of the photos."
+          },
+          "image_urls": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            },
+            "description": "On `reference`, in answers only. A link to each of `images`, in the same order."
+          },
+          "text": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "On `prompt`. May hold `{{names}}` that a Variables node fills."
+          },
+          "inline": {
+            "type": "boolean",
+            "description": "On `prompt`."
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "description": "On `variables`. A run takes one row."
+          },
+          "models": {
+            "type": "array",
+            "description": "On a model step. The models it may run, first choice first; each next one is tried only when the one before fails.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "model": {
+                  "type": "string",
+                  "example": "black-forest-labs/flux-schnell"
+                },
+                "settings": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "WorkflowEdge": {
+        "type": "object",
+        "description": "A wire from one node's output port to another's input port.",
+        "required": [
+          "id",
+          "source",
+          "source_port",
+          "target",
+          "target_port"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string",
+            "description": "Id of the node the wire starts at."
+          },
+          "source_port": {
+            "type": "string",
+            "example": "images"
+          },
+          "target": {
+            "type": "string",
+            "description": "Id of the node the wire ends at."
+          },
+          "target_port": {
+            "type": "string",
+            "example": "image_urls"
+          }
+        }
+      },
+      "Run": {
+        "type": "object",
+        "description": "One run of a workflow, the same on every route, in the callback and in MCP.",
+        "required": [
+          "id",
+          "workflow",
+          "retry_of",
+          "batch_id",
+          "batch_index",
+          "variables",
+          "metadata",
+          "status",
+          "error",
+          "credits",
+          "output",
+          "created_at",
+          "ended_at",
+          "nodes",
+          "edges"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "workflow": {
+            "type": "object",
+            "required": [
+              "id",
+              "name"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "format": "uuid"
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "retry_of": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "The run this one tries again, `null` for a run started from the workflow.",
+            "properties": {
+              "id": {
+                "type": "string",
+                "format": "uuid"
+              }
+            }
+          },
+          "batch_id": {
+            "type": "string",
+            "format": "uuid",
+            "description": "The batch the run belongs to; a run with no batch of its own is its own batch."
+          },
+          "batch_index": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "variables": {
+            "type": "object",
+            "additionalProperties": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "description": "The value each `{{name}}` of the workflow's prompts was filled with, `{}` when it has none."
+          },
+          "metadata": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "The `metadata` the run was started with, `null` when none was sent.",
+            "additionalProperties": {
+              "type": [
+                "string",
+                "number",
+                "boolean",
+                "null"
+              ]
+            }
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "running",
+              "succeeded",
+              "failed",
+              "cancelled"
+            ]
+          },
+          "error": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/RunError"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Why the run failed, the error of the first step that failed. `null` otherwise."
+          },
+          "credits": {
+            "type": "integer",
+            "description": "What the steps have cost so far."
+          },
+          "output": {
+            "type": "array",
+            "description": "The final images, as links, each once, in the order the Outputs hold them. `[]` until an Output has succeeded. The images of a run started with an API key are kept 7 days.",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
+          "created_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "ended_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "nodes": {
+            "type": "object",
+            "description": "How each node of the run went, by node id.",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/RunNode"
+            }
+          },
+          "edges": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/WorkflowEdge"
+            }
+          }
+        }
+      },
+      "RunError": {
+        "type": "object",
+        "required": [
+          "type",
+          "message"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "platform_fault",
+              "user_refusal",
+              "resource_exhausted"
+            ],
+            "description": "What to do about it. `platform_fault`: we failed, try again. `user_refusal`: the request was refused, change it. `resource_exhausted`: credits or a key's limit ran out.\n"
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      },
+      "RunNode": {
+        "type": "object",
+        "required": [
+          "type",
+          "name",
+          "models",
+          "prompt",
+          "status",
+          "error",
+          "reused",
+          "credits",
+          "byok",
+          "model",
+          "attempts",
+          "images",
+          "started_at",
+          "ended_at"
+        ],
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "models": {
+            "type": "array",
+            "description": "The models the node could run, as the run took it when it started.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "model": {
+                  "type": "string"
+                },
+                "settings": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "prompt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The prompt wired into the node, with its variables filled."
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "waiting",
+              "running",
+              "succeeded",
+              "failed",
+              "skipped"
+            ]
+          },
+          "error": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/RunError"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Only a node that failed has one."
+          },
+          "reused": {
+            "type": "boolean",
+            "description": "True when a retry carried the result over from the run it tries again, at no charge."
+          },
+          "credits": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "What the node cost, `null` for a node with no task."
+          },
+          "byok": {
+            "type": "boolean",
+            "description": "True when your own provider key paid for it."
+          },
+          "model": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "Once started, the model it is on, `null` before.",
+            "properties": {
+              "id": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "display_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "attempts": {
+            "type": "array",
+            "description": "The models the node tried, oldest first.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "node_id": {
+                  "type": "string"
+                },
+                "model": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "failed",
+                    "succeeded",
+                    "running"
+                  ]
+                },
+                "error": {
+                  "oneOf": [
+                    {
+                      "$ref": "#/components/schemas/RunError"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "credits": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "task": {
+                  "type": [
+                    "object",
+                    "null"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "images": {
+            "type": "array",
+            "description": "What the node made or holds, once it has succeeded.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          },
+          "started_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "ended_at": {
+            "type": [
+              "string",
+              "null"
+            ],
             "format": "date-time"
           }
         }
