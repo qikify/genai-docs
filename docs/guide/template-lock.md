@@ -389,7 +389,7 @@ If you want it locked sooner, click **Lock** in the web app or call `PUT /templa
 
 ### Rate limits
 
-A run costs one list request per 100 templates, plus one request for each template it locks. If you reach the per-minute limit, the API answers `429` with a `Retry-After` header, and the script waits that long and retries. A first run over several hundred templates can therefore take a few minutes. Later runs only lock what changed, so they are quick. See [Rate Limits & Credits](./rate-limits.md).
+A run makes one list request per 100 templates, plus one request for each template it locks. None of them count towards the Free plan's daily limit. The first run takes the longest; later runs only lock what changed.
 
 ### Troubleshooting
 
@@ -420,5 +420,5 @@ A run costs one list request per 100 templates, plus one request for each templa
 - [Fallback Template](./fallback-template.md): a backup template for when a model fails.
 - [Organization](./organization.md): roles and what each of them can do.
 - [Authentication](./authentication.md): where API keys come from and how to send them.
-- [Rate Limits & Credits](./rate-limits.md): the per-minute limit and how credits are counted.
+- [Rate Limits & Credits](./rate-limits.md): the daily limit and how credits are counted.
 - [Templates API reference](/api/#templates): the list, lock and unlock endpoints.
