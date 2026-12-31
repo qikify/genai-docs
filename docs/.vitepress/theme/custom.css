@@ -393,3 +393,20 @@ button.VPNavBarSearchButton .keys {
 .OAPathContentEnd h2 .header-anchor {
   top: 0;
 }
+
+/* ---- Compare pages ---- */
+.ih-compare-doc .VPDoc .content-container {
+  max-width: 1120px;
+}
+
+@media (min-width: 960px) {
+  .ih-compare-doc .VPDoc {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .ih-compare-doc .VPDoc .content {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}

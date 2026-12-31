@@ -1,0 +1,3191 @@
+{
+  "slug": "face-cutout",
+  "title": "Face Cutout Comparison: ImagenHub vs Cutout Pro",
+  "totalCount": 150,
+  "columns": [
+    {
+      "key": "orig",
+      "label": "Original",
+      "kind": "original"
+    },
+    {
+      "key": "ih",
+      "label": "ImagenHub",
+      "kind": "imagenhub"
+    },
+    {
+      "key": "cp",
+      "label": "Cutout Pro",
+      "kind": "provider"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "single-person",
+      "label": "Single Person",
+      "count": 68
+    },
+    {
+      "slug": "dog-cat",
+      "label": "Dog & Cat",
+      "count": 59
+    },
+    {
+      "slug": "multi-person",
+      "label": "Multi-Person",
+      "count": 23
+    }
+  ],
+  "cases": [
+    {
+      "id": "001",
+      "num": "#001",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000027186.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/001-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/001-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/001-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "num": "#002",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "commons_blonde_hair_bokeh.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/002-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/002-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/002-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "num": "#003",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000209747.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/003-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/003-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/003-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "num": "#004",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000331075.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/004-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/004-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/004-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "num": "#005",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000357459.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/005-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/005-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/005-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "num": "#006",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000364636.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/006-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/006-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/006-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "num": "#007",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000424545.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/007-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/007-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/007-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "num": "#008",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "commons_chocolate_persian_purple.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/008-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/008-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/008-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "num": "#009",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "commons_maine_coon_blue_sky.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/009-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/009-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/009-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "num": "#010",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "commons_persian_tortie_fur.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/010-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/010-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/010-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "num": "#011",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "user_white_puppy_fluffy.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/011-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/011-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/011-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "012",
+      "num": "#012",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000058350.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/012-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/012-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/012-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "013",
+      "num": "#013",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000194716.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/013-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/013-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/013-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "014",
+      "num": "#014",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "14996438642_58c976f957_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/014-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/014-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/014-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "015",
+      "num": "#015",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "16033420983_bf2714ea70_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/015-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/015-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/015-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "016",
+      "num": "#016",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "16756405415_234c47784a_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/016-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/016-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/016-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "017",
+      "num": "#017",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "27378578609_9fb95e6d18_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/017-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/017-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/017-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "018",
+      "num": "#018",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "27438080369_61ae60ab4a_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/018-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/018-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/018-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "019",
+      "num": "#019",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "31727147035_ef01d2496d_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/019-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/019-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/019-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "020",
+      "num": "#020",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "32680360593_196431a953_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/020-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/020-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/020-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "021",
+      "num": "#021",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "3284532104_aaf266bfb3_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/021-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/021-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/021-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "022",
+      "num": "#022",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "48020524488_499f7403f3_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/022-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/022-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/022-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "023",
+      "num": "#023",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "5568806374_e947232b97_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/023-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/023-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/023-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "024",
+      "num": "#024",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "5856163574_fd870a0e1d_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/024-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/024-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/024-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "025",
+      "num": "#025",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "6146816_556eaff97f_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/025-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/025-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/025-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "026",
+      "num": "#026",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "7050227021_4898a00341_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/026-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/026-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/026-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "027",
+      "num": "#027",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "8646915801_429929b96a_o.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/027-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/027-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/027-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "028",
+      "num": "#028",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000008532.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/028-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/028-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/028-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "029",
+      "num": "#029",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000010579.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/029-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/029-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/029-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "030",
+      "num": "#030",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000016598.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/030-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/030-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/030-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "031",
+      "num": "#031",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000019924.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/031-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/031-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/031-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "032",
+      "num": "#032",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000020333.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/032-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/032-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/032-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "033",
+      "num": "#033",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000033303.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/033-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/033-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/033-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "034",
+      "num": "#034",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000042102.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/034-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/034-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/034-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "035",
+      "num": "#035",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000046223.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/035-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/035-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/035-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "036",
+      "num": "#036",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000046371.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/036-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/036-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/036-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "037",
+      "num": "#037",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000048564.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/037-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/037-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/037-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "038",
+      "num": "#038",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000050811.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/038-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/038-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/038-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "039",
+      "num": "#039",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000055528.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/039-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/039-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/039-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "040",
+      "num": "#040",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000071938.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/040-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/040-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/040-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "041",
+      "num": "#041",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000127660.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/041-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/041-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/041-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "042",
+      "num": "#042",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000131444.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/042-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/042-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/042-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "043",
+      "num": "#043",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000168974.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/043-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/043-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/043-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "044",
+      "num": "#044",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000193348.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/044-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/044-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/044-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "045",
+      "num": "#045",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000200421.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/045-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/045-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/045-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "046",
+      "num": "#046",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000201646.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/046-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/046-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/046-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "047",
+      "num": "#047",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000206025.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/047-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/047-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/047-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "048",
+      "num": "#048",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000229111.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/048-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/048-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/048-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "049",
+      "num": "#049",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000229180.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/049-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/049-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/049-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "050",
+      "num": "#050",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000237118.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/050-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/050-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/050-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "051",
+      "num": "#051",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000245026.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/051-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/051-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/051-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "052",
+      "num": "#052",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000248400.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/052-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/052-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/052-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "053",
+      "num": "#053",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000249336.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/053-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/053-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/053-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "054",
+      "num": "#054",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000254368.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/054-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/054-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/054-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "055",
+      "num": "#055",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000254703.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/055-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/055-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/055-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "056",
+      "num": "#056",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000257896.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/056-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/056-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/056-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "057",
+      "num": "#057",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000262895.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/057-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/057-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/057-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "058",
+      "num": "#058",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000271997.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/058-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/058-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/058-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "059",
+      "num": "#059",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000302882.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/059-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/059-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/059-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "060",
+      "num": "#060",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000311394.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/060-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/060-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/060-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "061",
+      "num": "#061",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000322944.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/061-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/061-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/061-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "062",
+      "num": "#062",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000334417.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/062-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/062-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/062-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "063",
+      "num": "#063",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000346968.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/063-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/063-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/063-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "064",
+      "num": "#064",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000349594.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/064-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/064-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/064-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "065",
+      "num": "#065",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000356531.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/065-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/065-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/065-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "066",
+      "num": "#066",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000368212.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/066-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/066-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/066-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "067",
+      "num": "#067",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000389812.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/067-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/067-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/067-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "068",
+      "num": "#068",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000394940.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/068-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/068-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/068-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "069",
+      "num": "#069",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000425361.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/069-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/069-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/069-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "070",
+      "num": "#070",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000456662.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/070-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/070-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/070-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "071",
+      "num": "#071",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000473406.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/071-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/071-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/071-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "072",
+      "num": "#072",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000473869.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/072-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/072-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/072-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "073",
+      "num": "#073",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000474854.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/073-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/073-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/073-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "074",
+      "num": "#074",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000481386.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/074-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/074-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/074-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "075",
+      "num": "#075",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000503755.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/075-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/075-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/075-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "076",
+      "num": "#076",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000506933.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/076-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/076-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/076-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "077",
+      "num": "#077",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000532058.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/077-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/077-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/077-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "078",
+      "num": "#078",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000562243.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/078-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/078-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/078-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "079",
+      "num": "#079",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000568660.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/079-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/079-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/079-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "080",
+      "num": "#080",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000010363.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/080-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/080-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/080-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "081",
+      "num": "#081",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000015497.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/081-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/081-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/081-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "082",
+      "num": "#082",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000017320.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/082-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/082-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/082-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "083",
+      "num": "#083",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000022192.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/083-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/083-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/083-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "084",
+      "num": "#084",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000032586.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/084-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/084-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/084-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "085",
+      "num": "#085",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000039828.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/085-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/085-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/085-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "086",
+      "num": "#086",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000061333.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/086-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/086-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/086-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "087",
+      "num": "#087",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000063552.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/087-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/087-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/087-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "088",
+      "num": "#088",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000072813.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/088-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/088-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/088-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "089",
+      "num": "#089",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000076417.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/089-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/089-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/089-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "090",
+      "num": "#090",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000077595.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/090-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/090-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/090-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "091",
+      "num": "#091",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000078426.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/091-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/091-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/091-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "092",
+      "num": "#092",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000079196.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/092-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/092-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/092-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "093",
+      "num": "#093",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000080666.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/093-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/093-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/093-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "094",
+      "num": "#094",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000082807.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/094-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/094-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/094-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "095",
+      "num": "#095",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000110395.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/095-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/095-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/095-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "096",
+      "num": "#096",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000116825.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/096-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/096-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/096-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "097",
+      "num": "#097",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000117789.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/097-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/097-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/097-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "098",
+      "num": "#098",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000118480.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/098-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/098-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/098-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "099",
+      "num": "#099",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000121547.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/099-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/099-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/099-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "100",
+      "num": "#100",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000123765.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/100-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/100-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/100-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "101",
+      "num": "#101",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000131938.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/101-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/101-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/101-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "102",
+      "num": "#102",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000155291.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/102-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/102-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/102-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "103",
+      "num": "#103",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000181859.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/103-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/103-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/103-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "104",
+      "num": "#104",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000186296.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/104-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/104-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/104-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "105",
+      "num": "#105",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000213445.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/105-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/105-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/105-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "106",
+      "num": "#106",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000227044.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/106-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/106-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/106-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "107",
+      "num": "#107",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000245764.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/107-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/107-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/107-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "108",
+      "num": "#108",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000255965.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/108-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/108-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/108-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "109",
+      "num": "#109",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000261161.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/109-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/109-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/109-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "110",
+      "num": "#110",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000304560.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/110-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/110-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/110-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "111",
+      "num": "#111",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000305278.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/111-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/111-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/111-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "112",
+      "num": "#112",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000312213.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/112-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/112-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/112-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "113",
+      "num": "#113",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000329641.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/113-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/113-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/113-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "114",
+      "num": "#114",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000343076.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/114-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/114-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/114-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "115",
+      "num": "#115",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000347930.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/115-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/115-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/115-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "116",
+      "num": "#116",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000353970.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/116-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/116-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/116-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "117",
+      "num": "#117",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000354799.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/117-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/117-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/117-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "118",
+      "num": "#118",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000377575.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/118-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/118-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/118-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "119",
+      "num": "#119",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000386619.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/119-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/119-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/119-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "120",
+      "num": "#120",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000389933.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/120-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/120-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/120-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "121",
+      "num": "#121",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000392818.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/121-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/121-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/121-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "122",
+      "num": "#122",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000407960.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/122-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/122-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/122-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "123",
+      "num": "#123",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000419051.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/123-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/123-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/123-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "124",
+      "num": "#124",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000452891.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/124-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/124-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/124-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "125",
+      "num": "#125",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000464522.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/125-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/125-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/125-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "126",
+      "num": "#126",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000491757.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/126-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/126-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/126-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "127",
+      "num": "#127",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000517832.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/127-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/127-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/127-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "128",
+      "num": "#128",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000524280.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/128-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/128-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/128-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "129",
+      "num": "#129",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000568690.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/129-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/129-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/129-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "130",
+      "num": "#130",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000011051.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/130-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/130-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/130-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "131",
+      "num": "#131",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000018380.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/131-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/131-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/131-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "132",
+      "num": "#132",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000025386.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/132-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/132-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/132-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "133",
+      "num": "#133",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000025393.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/133-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/133-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/133-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "134",
+      "num": "#134",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000032334.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/134-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/134-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/134-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "135",
+      "num": "#135",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000032901.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/135-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/135-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/135-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "136",
+      "num": "#136",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000058539.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/136-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/136-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/136-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "137",
+      "num": "#137",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000060102.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/137-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/137-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/137-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "138",
+      "num": "#138",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000068093.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/138-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/138-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/138-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "139",
+      "num": "#139",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000073533.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/139-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/139-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/139-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "140",
+      "num": "#140",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000084674.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/140-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/140-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/140-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "141",
+      "num": "#141",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000100238.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/141-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/141-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/141-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "142",
+      "num": "#142",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000109118.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/142-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/142-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/142-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "143",
+      "num": "#143",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000156076.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/143-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/143-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/143-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "144",
+      "num": "#144",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000185890.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/144-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/144-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/144-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "145",
+      "num": "#145",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000192699.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/145-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/145-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/145-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "146",
+      "num": "#146",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000201426.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/146-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/146-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/146-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "147",
+      "num": "#147",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000286553.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/147-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/147-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/147-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "148",
+      "num": "#148",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000292082.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/148-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/148-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/148-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "149",
+      "num": "#149",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000334399.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/149-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/149-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/149-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "150",
+      "num": "#150",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000412362.jpg",
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/face-cutout/150-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/face-cutout/150-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/face-cutout/150-cp.webp"
+        }
+      ]
+    }
+  ]
+}
