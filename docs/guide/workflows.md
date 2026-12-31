@@ -464,6 +464,7 @@ Results show one row for each run, labeled with its values.
 
 Start with [Compare models or prompts](#compare) on 3 of your test photos. When you have picked a model, use [Chain steps](#chain) to finish the setup and save it as a template.
 
+- [Run a workflow through the API](/api/startRun): start a saved workflow on your own images from your code.
 - [Call endpoint](./call-endpoint.md): send an image to your own server in the middle of a workflow.
 - [Templates](./templates.md): save prompts and model settings.
 - [Variable Runner](./variable-runner.md): run a saved template with a table of values.

@@ -6,6 +6,8 @@ ImagenHub uses two systems depending on your tier: a daily limit for free accoun
 
 A Free organization may make 20 requests a day to `POST /process`. The count belongs to the organization and starts again at 00:00 UTC. The request after the twentieth is answered with a `429` [`daily-limit-reached`](/errors/daily-limit-reached) problem and saved as a failed task, and nothing is charged. A subscription lifts the limit.
 
+The free credits a new account starts with last 3 days. Start a plan within that time and you keep them. Free credits given before 31 December 2026 do not expire.
+
 ## Paid tier (credits)
 
 Paid accounts have no rate limits. Instead, each request deducts credits based on the model-provider cost. A key can also have a credit limit of its own; see [API Key Limits](/guide/api-key-limits).
@@ -46,7 +48,7 @@ curl https://api.imagenhub.ai/api/model-providers
 
 ## BYOK and credits
 
-When using [your own provider keys](/guide/byok), the cost to the provider is charged to your provider account directly. ImagenHub credit deduction may still apply depending on your plan.
+A run on [your own provider key](/guide/byok) is billed by the provider and costs none of the model's credits. ImagenHub may charge a small fee in credits for each run that succeeds; see [What a run costs](/guide/byok#what-a-run-costs).
 
 ## Checking your balance
 

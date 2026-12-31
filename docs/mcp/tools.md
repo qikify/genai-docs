@@ -6,7 +6,7 @@ outline: [2, 3]
 
 The server has 28 tools. They run on the same account, credits, templates and tasks as the [REST API](/api/), and each tool that has a matching REST call links to it.
 
-Your client may list fewer. Your [role](/mcp/connecting#who-gets-which-tools) decides which tools it is offered, and the [workflow tools](#workflows) appear only where [Workflows](/guide/workflows) is available.
+Your client may list fewer. Your [role](/mcp/connecting#who-gets-which-tools) decides which tools it is offered.
 
 | Group | Tools |
 |---|---|
@@ -236,7 +236,7 @@ Returns the design's box (`box_2d`, from 0 to 1000, y first), its tilt (`rotatio
 
 ## Workflows
 
-A [workflow](/guide/workflows) is a graph of steps: nodes, joined by edges. Build one with `list-node-types` and `create-workflow`, start it with `run-workflow`, then poll `get-run`. These tools appear only where Workflows is available.
+A [workflow](/guide/workflows) is a graph of steps: nodes, joined by edges. Build one with `list-node-types` and `create-workflow`, start it with `run-workflow`, then poll `get-run`.
 
 ### `list-node-types`
 

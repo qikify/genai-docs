@@ -4,6 +4,10 @@ All notable changes to the ImagenHub API.
 
 ## Unreleased
 
+The free credits a new account starts with now last 3 days, unless it starts a plan first. Free credits given before 31 December 2026 do not expire.
+
+[Workflows](/guide/workflows) are in the API reference. Start a saved workflow with [`POST /workflows/{workflow}/runs`](/api/startRun) and read the result with [`GET /runs/{run}`](/api/getRun), or have it posted to your `webhook_url`.
+
 The Free plan's per-minute limit is removed, and with it the `rate_limit_exceeded` error and the `X-RateLimit-Limit-Minute` and `X-RateLimit-Remaining-Minute` headers. The daily limit on `POST /process` is unchanged.
 
 Signing in from a server is removed as of 21 December 2026. `POST /auth/login` accepts calls only from the dashboard and answers any other with `403`, `POST /auth/refresh` is gone, and the JWTs they issued no longer work. Use an [API key](/guide/authentication). To follow your credit balance, use the [`credits.low` alert](/guide/webhooks#know-before-your-credits-run-out).
