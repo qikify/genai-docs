@@ -4,6 +4,7 @@ import spec from '../../public/openapi.json'
 import 'vitepress-openapi/dist/style.css'
 import './custom.css'
 import ApiEndpoints from './ApiEndpoints.vue'
+import CompareWorkspace from './CompareWorkspace.vue'
 
 export default {
   extends: DefaultTheme,
@@ -24,5 +25,6 @@ export default {
     })
     theme.enhanceApp({ ...ctx, openapi })
     ctx.app.component('ApiEndpoints', ApiEndpoints)
+    ctx.app.component('CompareWorkspace', CompareWorkspace)
   },
 }

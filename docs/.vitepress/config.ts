@@ -54,7 +54,7 @@ export default defineConfig({
     [
       'link',
       {
-        href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500;600;700&display=swap',
         rel: 'stylesheet',
       },
     ],
@@ -91,6 +91,7 @@ export default defineConfig({
       { text: 'Teeinblue', link: '/teeinblue/', activeMatch: '/teeinblue/' },
       { text: 'MCP', link: '/mcp/', activeMatch: '/mcp/' },
       { text: 'API Reference', link: '/api/', activeMatch: '/api/' },
+      { text: 'Compare', link: '/compare/remove-background', activeMatch: '^/compare' },
       { text: 'imagenhub.ai', link: 'https://imagenhub.ai', target: '_blank' },
     ],
 
@@ -186,6 +187,16 @@ export default defineConfig({
           ],
         },
         ...useSidebar({ spec, linkPrefix: '/api/' }).generateSidebarGroups(),
+      ],
+
+      '/compare/': [
+        {
+          text: 'Compare',
+          items: [
+            { text: 'Remove Background', link: '/compare/remove-background' },
+            { text: 'Face Cutout', link: '/compare/face-cutout' },
+          ],
+        },
       ],
     },
 
