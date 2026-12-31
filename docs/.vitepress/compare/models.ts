@@ -1,4 +1,5 @@
 import faceCutoutData from './data/face-cutout.json'
+import removeBackgroundData from './data/remove-background.json'
 
 export type ColumnKind = 'original' | 'imagenhub' | 'provider'
 
@@ -19,12 +20,22 @@ export interface ComparisonImage {
   src: string
 }
 
+export interface ComparisonSource {
+  dataset: string
+  label: string
+  url: string | null
+  licenseLabel: string | null
+  licenseUrl: string | null
+  author?: string | null
+}
+
 export interface ComparisonCase {
   id: string
   num: string
   cat: string
   catLabel: string
   name: string
+  source?: ComparisonSource
   images: ComparisonImage[]
 }
 
@@ -54,31 +65,20 @@ export interface CompareModelEntry {
 
 export const COMPARE_MODELS: CompareModelEntry[] = [
   {
+    slug: 'remove-background',
+    name: 'Remove Background',
+    route: '/compare/remove-background',
+    subtitle: 'ImagenHub vs Cutout Pro',
+    status: 'ready',
+    dataset: removeBackgroundData as ComparisonDataset,
+  },
+  {
     slug: 'face-cutout',
     name: 'Face Cutout',
     route: '/compare/face-cutout',
     subtitle: 'ImagenHub vs Cutout Pro',
     status: 'ready',
     dataset: faceCutoutData as ComparisonDataset,
-  },
-  {
-    slug: 'remove-background',
-    name: 'Remove Background',
-    route: '/compare/remove-background',
-    subtitle: 'ImagenHub vs Other Providers',
-    status: 'coming-soon',
-    dataset: null,
-    placeholder: {
-      title: 'Remove Background Comparison',
-      description:
-        'Side-by-side visual benchmark comparing ImagenHub Remove Background against other providers will be published here soon.',
-      categories: ['Portrait', 'Product', 'Animal & Fur', 'Complex Edges'],
-      columns: [
-        { key: 'orig', label: 'Original', kind: 'original' },
-        { key: 'ih', label: 'ImagenHub', kind: 'imagenhub' },
-        { key: 'provider', label: 'Other Providers', kind: 'provider' },
-      ],
-    },
   },
 ]
 

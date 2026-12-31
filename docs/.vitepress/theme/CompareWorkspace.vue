@@ -127,6 +127,10 @@ function onKeyDown(e: KeyboardEvent) {
 
 onMounted(() => {
   window.addEventListener('keydown', onKeyDown)
+  const catParam = new URLSearchParams(window.location.search).get('cat')
+  if (catParam && dataset.value?.categories.some((c) => c.slug === catParam)) {
+    selectedCategory.value = catParam
+  }
 })
 
 onBeforeUnmount(() => {
@@ -223,6 +227,33 @@ onBeforeUnmount(() => {
               </figcaption>
             </figure>
           </div>
+
+          <footer v-if="item.source" class="ih-card-source">
+            <span class="ih-source-prefix">Original:</span>
+            <a
+              v-if="item.source.url"
+              :href="item.source.url"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ih-source-link"
+            >{{ item.source.label }}</a>
+            <span v-else class="ih-source-text">{{ item.source.label }}</span>
+            <template v-if="item.source.licenseLabel">
+              <span class="ih-source-sep" aria-hidden="true">·</span>
+              <a
+                v-if="item.source.licenseUrl"
+                :href="item.source.licenseUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ih-source-license"
+              >{{ item.source.licenseLabel }}</a>
+              <span v-else class="ih-source-license">{{ item.source.licenseLabel }}</span>
+            </template>
+            <template v-if="item.source.author">
+              <span class="ih-source-sep" aria-hidden="true">·</span>
+              <span class="ih-source-author">{{ item.source.author }}</span>
+            </template>
+          </footer>
         </section>
       </div>
     </template>
@@ -374,7 +405,32 @@ onBeforeUnmount(() => {
           </div>
 
           <div class="ih-lb-footer">
-            Use ← / → to compare outputs · Esc to close
+            <span v-if="lightboxCase.source" class="ih-lb-source">
+              Original:
+              <a
+                v-if="lightboxCase.source.url"
+                :href="lightboxCase.source.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ih-source-link"
+              >{{ lightboxCase.source.label }}</a>
+              <span v-else>{{ lightboxCase.source.label }}</span>
+              <template v-if="lightboxCase.source.licenseLabel">
+                ·
+                <a
+                  v-if="lightboxCase.source.licenseUrl"
+                  :href="lightboxCase.source.licenseUrl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="ih-source-license"
+                >{{ lightboxCase.source.licenseLabel }}</a>
+                <span v-else>{{ lightboxCase.source.licenseLabel }}</span>
+              </template>
+              <template v-if="lightboxCase.source.author">
+                · <span class="ih-source-author">{{ lightboxCase.source.author }}</span>
+              </template>
+            </span>
+            <span class="ih-lb-hint">Use ← / → to compare · Esc to close</span>
           </div>
         </div>
       </div>
@@ -628,6 +684,57 @@ onBeforeUnmount(() => {
   font-weight: 700;
 }
 
+.ih-card-source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid color-mix(in srgb, var(--vp-c-divider) 65%, transparent);
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--vp-c-text-3);
+}
+
+.ih-source-prefix {
+  font-family: var(--vp-font-family-mono);
+  font-size: 11px;
+  color: var(--vp-c-text-3);
+}
+
+.ih-source-text {
+  color: var(--vp-c-text-2);
+}
+
+.ih-source-link,
+.ih-source-license {
+  color: var(--vp-c-text-2) !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.ih-source-link:hover,
+.ih-source-license:hover {
+  color: var(--vp-c-text-1) !important;
+  border-bottom-color: var(--vp-c-default-1);
+}
+
+.ih-source-sep {
+  opacity: 0.6;
+}
+
+.ih-source-license {
+  font-family: var(--vp-font-family-mono);
+  font-size: 11px;
+  color: var(--vp-c-text-3) !important;
+}
+
+.ih-source-author {
+  color: var(--vp-c-text-3);
+}
+
 @media (max-width: 768px) {
   .ih-card {
     padding: 14px 14px 12px;
@@ -830,12 +937,26 @@ onBeforeUnmount(() => {
 }
 
 .ih-lb-footer {
-  padding: 8px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 9px 16px;
   border-top: 1px solid var(--vp-c-divider);
   background: var(--vp-c-bg-alt);
   font-family: var(--vp-font-family-mono);
   font-size: 11.5px;
   color: var(--vp-c-text-3);
-  text-align: center;
+}
+
+.ih-lb-source {
+  font-family: var(--vp-font-family-base);
+  font-size: 12px;
+  color: var(--vp-c-text-3);
+}
+
+.ih-lb-hint {
+  margin-left: auto;
 }
 </style>

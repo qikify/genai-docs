@@ -1,0 +1,5281 @@
+{
+  "slug": "remove-background",
+  "title": "Remove Background Comparison: ImagenHub vs Cutout Pro",
+  "totalCount": 180,
+  "columns": [
+    {
+      "key": "orig",
+      "label": "Original",
+      "kind": "original"
+    },
+    {
+      "key": "ih",
+      "label": "ImagenHub",
+      "kind": "imagenhub"
+    },
+    {
+      "key": "cp",
+      "label": "Cutout Pro",
+      "kind": "provider"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "single-person",
+      "label": "Single Person",
+      "count": 64
+    },
+    {
+      "slug": "dog-cat",
+      "label": "Dog & Cat",
+      "count": 60
+    },
+    {
+      "slug": "multi-person",
+      "label": "Multi-Person",
+      "count": 16
+    },
+    {
+      "slug": "genai",
+      "label": "GenAI",
+      "count": 10
+    },
+    {
+      "slug": "objects",
+      "label": "Objects",
+      "count": 10
+    },
+    {
+      "slug": "clothing",
+      "label": "Clothing",
+      "count": 10
+    },
+    {
+      "slug": "accessories",
+      "label": "Accessories",
+      "count": 10
+    }
+  ],
+  "cases": [
+    {
+      "id": "001",
+      "num": "#001",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "14429083354_23c8fddff5_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/001-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/001-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/001-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "num": "#002",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "2399432208_47d240db23_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/002-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/002-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/002-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "num": "#003",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "32552705987_fbc78cd29e_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/003-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/003-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/003-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "num": "#004",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "5588688353_3426d4b5d9_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/004-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/004-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/004-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "num": "#005",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "8196666445_52d7c14300_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/005-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/005-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/005-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "num": "#006",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000009448.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 9448)",
+        "url": "http://images.cocodataset.org/val2017/000000009448.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/006-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/006-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/006-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "num": "#007",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000027186.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 27186)",
+        "url": "http://images.cocodataset.org/val2017/000000027186.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/007-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/007-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/007-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "num": "#008",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000173830.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 173830)",
+        "url": "http://images.cocodataset.org/val2017/000000173830.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/008-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/008-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/008-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "num": "#009",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000209753.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 209753)",
+        "url": "http://images.cocodataset.org/val2017/000000209753.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/009-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/009-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/009-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "num": "#010",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000477689.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 477689)",
+        "url": "http://images.cocodataset.org/val2017/000000477689.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/010-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/010-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/010-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "num": "#011",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "commons_blonde_hair_bokeh.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Love_is_in_the_Air_(Unsplash).jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/011-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/011-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/011-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "012",
+      "num": "#012",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "commons_natural_afro_hair.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Natural_Afro_American_Hair.jpg",
+        "licenseLabel": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/012-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/012-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/012-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "013",
+      "num": "#013",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "commons_orange_hair_mountains.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Orange_hair_woman_in_mountains_(Unsplash).jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/013-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/013-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/013-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "014",
+      "num": "#014",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "commons_windblown_hair_sunset.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Blowin%27_in_the_wind..._-_Flickr_-_2_million-_views._Humbled_and_thanks.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/014-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/014-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/014-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "015",
+      "num": "#015",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "13179159164_1a4ae8d085_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/015-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/015-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/015-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "016",
+      "num": "#016",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "14299313536_ea3e61076c_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/016-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/016-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/016-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "017",
+      "num": "#017",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "14559969490_d33552a324_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/017-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/017-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/017-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "018",
+      "num": "#018",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "14561870264_b21b665f1f_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/018-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/018-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/018-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "019",
+      "num": "#019",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "15372445161_8f9a002163_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/019-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/019-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/019-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "020",
+      "num": "#020",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "15484589590_aa8c549b09_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/020-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/020-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/020-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "021",
+      "num": "#021",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "16033420983_bf2714ea70_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/021-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/021-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/021-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "022",
+      "num": "#022",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "16617208122_d49f100f58_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/022-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/022-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/022-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "023",
+      "num": "#023",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "16731963546_3148ea2b33_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/023-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/023-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/023-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "024",
+      "num": "#024",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "16756405415_234c47784a_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/024-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/024-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/024-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "025",
+      "num": "#025",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "17464489461_0e158881db_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/025-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/025-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/025-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "026",
+      "num": "#026",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "17692337940_44dfe102df_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/026-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/026-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/026-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "027",
+      "num": "#027",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "17876927642_a73799528c_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/027-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/027-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/027-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "028",
+      "num": "#028",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "18426592324_902aace2eb_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/028-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/028-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/028-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "029",
+      "num": "#029",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "19045402063_8d68cda3e2_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/029-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/029-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/029-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "030",
+      "num": "#030",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "1991971655_d7182c30e6_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/030-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/030-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/030-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "031",
+      "num": "#031",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "2286375093_90e0f3bd5c_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/031-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/031-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/031-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "032",
+      "num": "#032",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "27378578609_9fb95e6d18_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/032-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/032-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/032-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "033",
+      "num": "#033",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "27438080369_61ae60ab4a_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/033-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/033-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/033-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "034",
+      "num": "#034",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "28068209155_efecedf6ee_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/034-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/034-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/034-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "035",
+      "num": "#035",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "29556012541_3942bae649_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/035-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/035-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/035-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "036",
+      "num": "#036",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "32680360593_196431a953_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/036-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/036-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/036-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "037",
+      "num": "#037",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "35290106894_9725c465a6_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/037-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/037-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/037-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "038",
+      "num": "#038",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "40582488762_3ff469cfd2_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/038-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/038-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/038-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "039",
+      "num": "#039",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "4065842143_71bd1d0b2f_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/039-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/039-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/039-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "040",
+      "num": "#040",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "4082044950_d82c95164b_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/040-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/040-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/040-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "041",
+      "num": "#041",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "4262720719_98b283b577_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/041-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/041-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/041-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "042",
+      "num": "#042",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "48035016352_7cda75fccd_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/042-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/042-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/042-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "043",
+      "num": "#043",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "49020513826_d8fffe604d_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/043-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/043-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/043-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "044",
+      "num": "#044",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "50131649212_e89fcd353b_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/044-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/044-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/044-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "045",
+      "num": "#045",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "50238484256_6c8d245d7a_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/045-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/045-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/045-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "046",
+      "num": "#046",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "562923769_48519f411e_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/046-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/046-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/046-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "047",
+      "num": "#047",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "5856163574_fd870a0e1d_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/047-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/047-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/047-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "048",
+      "num": "#048",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "6542415853_7f81703517_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/048-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/048-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/048-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "049",
+      "num": "#049",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "7050227021_4898a00341_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/049-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/049-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/049-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "050",
+      "num": "#050",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "8038262829_c8e4aef99c_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/050-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/050-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/050-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "051",
+      "num": "#051",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "8646915801_429929b96a_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/051-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/051-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/051-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "052",
+      "num": "#052",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000162415.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 162415)",
+        "url": "http://images.cocodataset.org/val2017/000000162415.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/052-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/052-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/052-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "053",
+      "num": "#053",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000201646.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 201646)",
+        "url": "http://images.cocodataset.org/val2017/000000201646.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/053-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/053-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/053-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "054",
+      "num": "#054",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000274219.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 274219)",
+        "url": "http://images.cocodataset.org/val2017/000000274219.jpg",
+        "licenseLabel": "Flickr Commons",
+        "licenseUrl": "http://flickr.com/commons/usage/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/054-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/054-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/054-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "055",
+      "num": "#055",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000274640.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 274640)",
+        "url": "http://images.cocodataset.org/train2017/000000274640.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/055-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/055-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/055-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "056",
+      "num": "#056",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000296222.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 296222)",
+        "url": "http://images.cocodataset.org/val2017/000000296222.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/056-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/056-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/056-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "057",
+      "num": "#057",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000334417.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 334417)",
+        "url": "http://images.cocodataset.org/val2017/000000334417.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/057-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/057-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/057-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "058",
+      "num": "#058",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000344268.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 344268)",
+        "url": "http://images.cocodataset.org/val2017/000000344268.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/058-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/058-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/058-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "059",
+      "num": "#059",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000346968.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 346968)",
+        "url": "http://images.cocodataset.org/val2017/000000346968.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/059-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/059-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/059-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "060",
+      "num": "#060",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000349354.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 349354)",
+        "url": "http://images.cocodataset.org/train2017/000000349354.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/060-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/060-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/060-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "061",
+      "num": "#061",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000465179.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 465179)",
+        "url": "http://images.cocodataset.org/val2017/000000465179.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/061-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/061-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/061-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "062",
+      "num": "#062",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000547336.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 547336)",
+        "url": "http://images.cocodataset.org/val2017/000000547336.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/062-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/062-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/062-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "063",
+      "num": "#063",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000562243.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 562243)",
+        "url": "http://images.cocodataset.org/val2017/000000562243.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/063-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/063-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/063-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "064",
+      "num": "#064",
+      "cat": "single-person",
+      "catLabel": "Single Person",
+      "name": "coco2017_000000565877.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 565877)",
+        "url": "http://images.cocodataset.org/val2017/000000565877.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/064-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/064-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/064-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "065",
+      "num": "#065",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000108244.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 108244)",
+        "url": "http://images.cocodataset.org/val2017/000000108244.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/065-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/065-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/065-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "066",
+      "num": "#066",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000166277.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 166277)",
+        "url": "http://images.cocodataset.org/val2017/000000166277.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/066-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/066-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/066-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "067",
+      "num": "#067",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000209747.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 209747)",
+        "url": "http://images.cocodataset.org/val2017/000000209747.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/067-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/067-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/067-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "068",
+      "num": "#068",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000357459.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 357459)",
+        "url": "http://images.cocodataset.org/val2017/000000357459.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/068-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/068-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/068-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "069",
+      "num": "#069",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000364636.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 364636)",
+        "url": "http://images.cocodataset.org/val2017/000000364636.jpg",
+        "licenseLabel": "CC BY-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/069-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/069-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/069-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "070",
+      "num": "#070",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000367195.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 367195)",
+        "url": "http://images.cocodataset.org/val2017/000000367195.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/070-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/070-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/070-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "071",
+      "num": "#071",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000424545.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 424545)",
+        "url": "http://images.cocodataset.org/val2017/000000424545.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/071-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/071-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/071-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "072",
+      "num": "#072",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "commons_maine_coon_blue_sky.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Maine_Coon_male_NO_Sigdalskauen_Balder.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/072-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/072-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/072-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "073",
+      "num": "#073",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "user_samoyed_pink_confetti.jpg",
+      "source": {
+        "dataset": "User upload",
+        "label": "User Upload",
+        "url": null,
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/073-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/073-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/073-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "074",
+      "num": "#074",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "user_white_puppy_fluffy.jpg",
+      "source": {
+        "dataset": "User upload",
+        "label": "User Upload",
+        "url": null,
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/074-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/074-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/074-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "075",
+      "num": "#075",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000010363.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 10363)",
+        "url": "http://images.cocodataset.org/val2017/000000010363.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/075-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/075-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/075-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "076",
+      "num": "#076",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000015497.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 15497)",
+        "url": "http://images.cocodataset.org/val2017/000000015497.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/076-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/076-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/076-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "077",
+      "num": "#077",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000029393.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 29393)",
+        "url": "http://images.cocodataset.org/val2017/000000029393.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/077-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/077-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/077-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "078",
+      "num": "#078",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000032586.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 32586)",
+        "url": "http://images.cocodataset.org/train2017/000000032586.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/078-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/078-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/078-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "079",
+      "num": "#079",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000058111.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 58111)",
+        "url": "http://images.cocodataset.org/val2017/000000058111.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/079-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/079-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/079-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "080",
+      "num": "#080",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000061333.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 61333)",
+        "url": "http://images.cocodataset.org/val2017/000000061333.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/080-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/080-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/080-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "081",
+      "num": "#081",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000072813.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 72813)",
+        "url": "http://images.cocodataset.org/val2017/000000072813.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/081-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/081-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/081-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "082",
+      "num": "#082",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000078426.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 78426)",
+        "url": "http://images.cocodataset.org/val2017/000000078426.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/082-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/082-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/082-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "083",
+      "num": "#083",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000078823.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 78823)",
+        "url": "http://images.cocodataset.org/val2017/000000078823.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/083-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/083-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/083-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "084",
+      "num": "#084",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000080666.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 80666)",
+        "url": "http://images.cocodataset.org/val2017/000000080666.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/084-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/084-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/084-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "085",
+      "num": "#085",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000081748.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 81748)",
+        "url": "http://images.cocodataset.org/train2017/000000081748.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/085-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/085-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/085-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "086",
+      "num": "#086",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000082807.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 82807)",
+        "url": "http://images.cocodataset.org/val2017/000000082807.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/086-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/086-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/086-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "087",
+      "num": "#087",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000090367.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 90367)",
+        "url": "http://images.cocodataset.org/train2017/000000090367.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/087-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/087-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/087-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "088",
+      "num": "#088",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000138492.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 138492)",
+        "url": "http://images.cocodataset.org/val2017/000000138492.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/088-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/088-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/088-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "089",
+      "num": "#089",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000155291.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 155291)",
+        "url": "http://images.cocodataset.org/val2017/000000155291.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/089-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/089-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/089-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "090",
+      "num": "#090",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000157807.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 157807)",
+        "url": "http://images.cocodataset.org/val2017/000000157807.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/090-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/090-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/090-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "091",
+      "num": "#091",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000163155.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 163155)",
+        "url": "http://images.cocodataset.org/val2017/000000163155.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/091-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/091-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/091-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "092",
+      "num": "#092",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000169197.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 169197)",
+        "url": "http://images.cocodataset.org/train2017/000000169197.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/092-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/092-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/092-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "093",
+      "num": "#093",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000181859.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 181859)",
+        "url": "http://images.cocodataset.org/val2017/000000181859.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/093-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/093-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/093-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "094",
+      "num": "#094",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000181969.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 181969)",
+        "url": "http://images.cocodataset.org/val2017/000000181969.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/094-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/094-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/094-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "095",
+      "num": "#095",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000186296.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 186296)",
+        "url": "http://images.cocodataset.org/val2017/000000186296.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/095-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/095-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/095-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "096",
+      "num": "#096",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000189600.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 189600)",
+        "url": "http://images.cocodataset.org/train2017/000000189600.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/096-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/096-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/096-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "097",
+      "num": "#097",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000213445.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 213445)",
+        "url": "http://images.cocodataset.org/val2017/000000213445.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/097-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/097-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/097-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "098",
+      "num": "#098",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000221693.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 221693)",
+        "url": "http://images.cocodataset.org/val2017/000000221693.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/098-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/098-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/098-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "099",
+      "num": "#099",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000222317.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 222317)",
+        "url": "http://images.cocodataset.org/val2017/000000222317.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/099-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/099-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/099-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "100",
+      "num": "#100",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000225670.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 225670)",
+        "url": "http://images.cocodataset.org/val2017/000000225670.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/100-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/100-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/100-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "101",
+      "num": "#101",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000227044.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 227044)",
+        "url": "http://images.cocodataset.org/val2017/000000227044.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/101-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/101-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/101-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "102",
+      "num": "#102",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000230150.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 230150)",
+        "url": "http://images.cocodataset.org/train2017/000000230150.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/102-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/102-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/102-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "103",
+      "num": "#103",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000245576.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 245576)",
+        "url": "http://images.cocodataset.org/val2017/000000245576.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/103-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/103-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/103-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "104",
+      "num": "#104",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000245764.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 245764)",
+        "url": "http://images.cocodataset.org/val2017/000000245764.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/104-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/104-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/104-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "105",
+      "num": "#105",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000255965.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 255965)",
+        "url": "http://images.cocodataset.org/val2017/000000255965.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/105-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/105-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/105-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "106",
+      "num": "#106",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000261161.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 261161)",
+        "url": "http://images.cocodataset.org/val2017/000000261161.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/106-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/106-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/106-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "107",
+      "num": "#107",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000283412.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 283412)",
+        "url": "http://images.cocodataset.org/val2017/000000283412.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/107-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/107-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/107-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "108",
+      "num": "#108",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000284623.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 284623)",
+        "url": "http://images.cocodataset.org/val2017/000000284623.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/108-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/108-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/108-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "109",
+      "num": "#109",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000291664.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 291664)",
+        "url": "http://images.cocodataset.org/val2017/000000291664.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/109-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/109-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/109-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "110",
+      "num": "#110",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000329319.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 329319)",
+        "url": "http://images.cocodataset.org/val2017/000000329319.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/110-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/110-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/110-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "111",
+      "num": "#111",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000329641.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 329641)",
+        "url": "http://images.cocodataset.org/train2017/000000329641.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/111-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/111-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/111-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "112",
+      "num": "#112",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000338901.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 338901)",
+        "url": "http://images.cocodataset.org/val2017/000000338901.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/112-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/112-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/112-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "113",
+      "num": "#113",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000354799.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 354799)",
+        "url": "http://images.cocodataset.org/train2017/000000354799.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/113-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/113-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/113-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "114",
+      "num": "#114",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000355344.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 355344)",
+        "url": "http://images.cocodataset.org/train2017/000000355344.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/114-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/114-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/114-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "115",
+      "num": "#115",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000355905.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 355905)",
+        "url": "http://images.cocodataset.org/val2017/000000355905.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/115-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/115-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/115-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "116",
+      "num": "#116",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000361571.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 361571)",
+        "url": "http://images.cocodataset.org/val2017/000000361571.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/116-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/116-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/116-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "117",
+      "num": "#117",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000361621.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 361621)",
+        "url": "http://images.cocodataset.org/val2017/000000361621.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/117-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/117-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/117-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "118",
+      "num": "#118",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000383372.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 383372)",
+        "url": "http://images.cocodataset.org/train2017/000000383372.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/118-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/118-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/118-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "119",
+      "num": "#119",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000386619.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 386619)",
+        "url": "http://images.cocodataset.org/train2017/000000386619.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/119-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/119-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/119-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "120",
+      "num": "#120",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000412240.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 412240)",
+        "url": "http://images.cocodataset.org/val2017/000000412240.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/120-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/120-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/120-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "121",
+      "num": "#121",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000477920.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 477920)",
+        "url": "http://images.cocodataset.org/train2017/000000477920.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/121-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/121-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/121-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "122",
+      "num": "#122",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000498286.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 498286)",
+        "url": "http://images.cocodataset.org/val2017/000000498286.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/122-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/122-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/122-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "123",
+      "num": "#123",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000517832.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 517832)",
+        "url": "http://images.cocodataset.org/val2017/000000517832.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/123-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/123-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/123-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "124",
+      "num": "#124",
+      "cat": "dog-cat",
+      "catLabel": "Dog & Cat",
+      "name": "coco2017_000000575357.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 575357)",
+        "url": "http://images.cocodataset.org/val2017/000000575357.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/124-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/124-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/124-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "125",
+      "num": "#125",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000012748.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 12748)",
+        "url": "http://images.cocodataset.org/val2017/000000012748.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/125-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/125-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/125-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "126",
+      "num": "#126",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000513567.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 513567)",
+        "url": "http://images.cocodataset.org/val2017/000000513567.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/126-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/126-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/126-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "127",
+      "num": "#127",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000032334.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 32334)",
+        "url": "http://images.cocodataset.org/val2017/000000032334.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/127-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/127-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/127-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "128",
+      "num": "#128",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000050380.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 50380)",
+        "url": "http://images.cocodataset.org/val2017/000000050380.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/128-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/128-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/128-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "129",
+      "num": "#129",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000060102.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 60102)",
+        "url": "http://images.cocodataset.org/val2017/000000060102.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/129-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/129-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/129-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "130",
+      "num": "#130",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000068093.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 68093)",
+        "url": "http://images.cocodataset.org/val2017/000000068093.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/130-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/130-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/130-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "131",
+      "num": "#131",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000087144.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 87144)",
+        "url": "http://images.cocodataset.org/val2017/000000087144.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/131-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/131-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/131-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "132",
+      "num": "#132",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000121744.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 121744)",
+        "url": "http://images.cocodataset.org/val2017/000000121744.jpg",
+        "licenseLabel": "CC BY-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/132-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/132-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/132-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "133",
+      "num": "#133",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000182155.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 182155)",
+        "url": "http://images.cocodataset.org/val2017/000000182155.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/133-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/133-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/133-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "134",
+      "num": "#134",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000248616.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 248616)",
+        "url": "http://images.cocodataset.org/val2017/000000248616.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/134-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/134-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/134-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "135",
+      "num": "#135",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000289059.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 289059)",
+        "url": "http://images.cocodataset.org/val2017/000000289059.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/135-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/135-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/135-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "136",
+      "num": "#136",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000309964.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 309964)",
+        "url": "http://images.cocodataset.org/val2017/000000309964.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/136-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/136-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/136-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "137",
+      "num": "#137",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000446651.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 446651)",
+        "url": "http://images.cocodataset.org/val2017/000000446651.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/137-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/137-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/137-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "138",
+      "num": "#138",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000482275.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 482275)",
+        "url": "http://images.cocodataset.org/val2017/000000482275.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/138-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/138-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/138-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "139",
+      "num": "#139",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000500565.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 500565)",
+        "url": "http://images.cocodataset.org/val2017/000000500565.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/139-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/139-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/139-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "140",
+      "num": "#140",
+      "cat": "multi-person",
+      "catLabel": "Multi-Person",
+      "name": "coco2017_000000567740.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 567740)",
+        "url": "http://images.cocodataset.org/val2017/000000567740.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/140-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/140-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/140-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "141",
+      "num": "#141",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_03_dalle3_ragdoll_cat.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons (DALL-E 3)",
+        "label": "Wikimedia Commons (DALL-E 3)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/A_cat_sitting_at_a_desk_actively_contributing_to_Wikip%C3%A9dia%2C_by_ChatGPT_4.0_%26_Dall-E_3.0_%282024%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/141-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/141-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/141-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "142",
+      "num": "#142",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_09_flux_blonde_ponytail.jpg",
+      "source": {
+        "dataset": "HuggingFace (strangerzonehf/Flux-Generated-Super-Portrait)",
+        "label": "HuggingFace FLUX Portrait",
+        "url": "https://huggingface.co/datasets/strangerzonehf/Flux-Generated-Super-Portrait",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/142-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/142-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/142-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "143",
+      "num": "#143",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_07_flux_autumn_portrait.jpg",
+      "source": {
+        "dataset": "HuggingFace (strangerzonehf/Flux-Generated-Super-Portrait)",
+        "label": "HuggingFace FLUX Portrait",
+        "url": "https://huggingface.co/datasets/strangerzonehf/Flux-Generated-Super-Portrait",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/143-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/143-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/143-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "144",
+      "num": "#144",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_01_mj_steampunk_dove.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons (Midjourney)",
+        "label": "Wikimedia Commons (Midjourney)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/A_mechanical_dove_8274822e-52fe-40fa-ac4d-f3cde5a332ae.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/144-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/144-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/144-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "145",
+      "num": "#145",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_12_mj_white_fantasy_wolf.jpg",
+      "source": {
+        "dataset": "HuggingFace (ehristoforu/midjourney-images)",
+        "label": "HuggingFace Midjourney v6",
+        "url": "https://huggingface.co/datasets/ehristoforu/midjourney-images",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/145-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/145-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/145-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "146",
+      "num": "#146",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_15_mj_fantasy_elf_staff.jpg",
+      "source": {
+        "dataset": "HuggingFace (ehristoforu/midjourney-images)",
+        "label": "HuggingFace Midjourney v6",
+        "url": "https://huggingface.co/datasets/ehristoforu/midjourney-images",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/146-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/146-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/146-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "147",
+      "num": "#147",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_16_mj_flowing_hair_art.jpg",
+      "source": {
+        "dataset": "HuggingFace (ehristoforu/midjourney-images)",
+        "label": "HuggingFace Midjourney v6",
+        "url": "https://huggingface.co/datasets/ehristoforu/midjourney-images",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/147-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/147-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/147-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "148",
+      "num": "#148",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_18_anime_butterfly_jar.jpg",
+      "source": {
+        "dataset": "Civitai (GenAI SFW)",
+        "label": "Civitai (GenAI)",
+        "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/abcd5ce3-1a1e-4698-9c22-72e2312e8e70/original=true/abcd5ce3-1a1e-4698-9c22-72e2312e8e70.jpeg",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/148-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/148-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/148-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "149",
+      "num": "#149",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_22_3d_cute_snowman.jpg",
+      "source": {
+        "dataset": "Civitai (GenAI SFW)",
+        "label": "Civitai (GenAI)",
+        "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/449668b3-487b-4a73-a6df-cb8ae580efd3/original=true/449668b3-487b-4a73-a6df-cb8ae580efd3.jpeg",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/149-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/149-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/149-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "150",
+      "num": "#150",
+      "cat": "genai",
+      "catLabel": "GenAI",
+      "name": "genai_27_popart_neon_portrait.jpg",
+      "source": {
+        "dataset": "Civitai (GenAI SFW)",
+        "label": "Civitai (GenAI)",
+        "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/4708487d-ea4d-4c8c-9591-bed5b282e05b/original=true/4708487d-ea4d-4c8c-9591-bed5b282e05b.jpeg",
+        "licenseLabel": null,
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/150-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/150-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/150-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "151",
+      "num": "#151",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_01_coffee_mug.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — City of London Cemetery café flat white coffee.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:City_of_London_Cemetery_caf%C3%A9_flat_white_coffee.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Acabashi"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/151-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/151-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/151-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "152",
+      "num": "#152",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_04_acoustic_guitar.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 00 Walden Acoustic Guitar D310e 01.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:00_Walden_Acoustic_Guitar_D310e_01.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Elmschrat"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/152-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/152-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/152-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "153",
+      "num": "#153",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_05_vintage_headphones.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 1970s or earlier Elega DR 243C stereo headphones made in Japan.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:1970s_or_earlier_Elega_DR_243C_stereo_headphones_made_in_Japan.jpg",
+        "licenseLabel": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "R. Henrik Nilsson"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/153-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/153-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/153-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "154",
+      "num": "#154",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_09_potted_houseplant.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — \"Plantinhas\" - Poço D'antas, Minas Gerais.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%22Plantinhas%22_-_Po%C3%A7o_D%27antas,_Minas_Gerais.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Leonardo Azevedo Barbosa"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/154-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/154-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/154-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "155",
+      "num": "#155",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_10_sony_dslr_camera.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 2016 Sony DSLR-A700.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:2016_Sony_DSLR-A700.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jacek Halicki"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/155-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/155-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/155-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "156",
+      "num": "#156",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_12_folding_pocket_knife.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — Rough Ryder Cotton Sampler.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Rough_Ryder_Cotton_Sampler.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "BDMillan"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/156-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/156-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/156-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "157",
+      "num": "#157",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_15_classic_violin.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — \"Barcelli\".jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%22Barcelli%22.jpg",
+        "licenseLabel": "Public domain",
+        "licenseUrl": null,
+        "author": "DocBarc"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/157-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/157-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/157-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "158",
+      "num": "#158",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_18_tiffany_stained_lamp.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — Lamp MET DP237924.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Lamp_MET_DP237924.jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Tiffany Studios"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/158-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/158-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/158-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "159",
+      "num": "#159",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_19_olympus_camera_strap.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — OLYMPUS E-P1.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:OLYMPUS_E-P1.jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "SakuragiSakuragi"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/159-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/159-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/159-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "160",
+      "num": "#160",
+      "cat": "objects",
+      "catLabel": "Objects",
+      "name": "wiki_obj_20_wood_hifi_speaker.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 110hz-77 smaa.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:110hz-77_smaa.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "NoteKosh"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/160-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/160-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/160-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "161",
+      "num": "#161",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_01_patterned_sweater.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — \"WIN\" patterned sweater.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:%22WIN%22_patterned_sweater.JPG",
+        "licenseLabel": "Public domain",
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/161-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/161-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/161-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "162",
+      "num": "#162",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_04_butterfly_dress.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 2008 Butterfly Hoodie by Damien Hirst for Adrian Nyman 01.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:2008_Butterfly_Hoodie_by_Damien_Hirst_for_Adrian_Nyman_01.jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Staff photographer, Rhode Island School of Design Museum of Art"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/162-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/162-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/162-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "163",
+      "num": "#163",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_05_ombre_tank_top.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 02123jfClothes shirts pants in Philippinesfvf 05.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:02123jfClothes_shirts_pants_in_Philippinesfvf_05.jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Judgefloro"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/163-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/163-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/163-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "164",
+      "num": "#164",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_06_tall_leather_boots.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 500px photo (22803961).jpeg",
+        "url": "https://commons.wikimedia.org/wiki/File:500px_photo_(22803961).jpeg",
+        "licenseLabel": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "author": "Jim Hawkins"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/164-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/164-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/164-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "165",
+      "num": "#165",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_09_running_shoes_track.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 137th SOW services Airmen support 35th FSS mission while training (9268283).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:137th_SOW_services_Airmen_support_35th_FSS_mission_while_training_(9268283).jpg",
+        "licenseLabel": "Public domain",
+        "licenseUrl": null,
+        "author": "U.S. Air National Guard photo by Senior Airman Erika Chapa"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/165-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/165-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/165-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "166",
+      "num": "#166",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_10_nike_air_sneaker.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — AIR ZOOM (54869671886).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:AIR_ZOOM_(54869671886).jpg",
+        "licenseLabel": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Wutthichai Charoenburi from Bangkok"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/166-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/166-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/166-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "167",
+      "num": "#167",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_13_cocktail_dress_back.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 1950c Christian Dior cocktail dress, jacquard-woven silk brocade with metallic threads 02.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:1950c_Christian_Dior_cocktail_dress,_jacquard-woven_silk_brocade_with_metallic_threads_02.jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Staff photographer, Rhode Island School of Design Museum of Art"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/167-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/167-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/167-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "168",
+      "num": "#168",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_14_cream_knit_cardigan.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — Aran cardigan.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Aran_cardigan.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Lisa Dusseault from USA"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/168-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/168-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/168-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "169",
+      "num": "#169",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_17_blue_brocade_vest.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 1845 waistcoat made from blue Chinese silk damask.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:1845_waistcoat_made_from_blue_Chinese_silk_damask.jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Photographer for Rhode Island School of Design Museum of Art"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/169-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/169-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/169-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "170",
+      "num": "#170",
+      "cat": "clothing",
+      "catLabel": "Clothing",
+      "name": "wiki_clo_18_charcoal_suit_vest.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 1959 suit, Kilgour, French and Stanbury Ltd. Glen Uruqhart check, basketweave wool 05.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:1959_suit,_Kilgour,_French_and_Stanbury_Ltd._Glen_Uruqhart_check,_basketweave_wool_05.jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Staff photographer, RISD Museum of Art"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/170-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/170-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/170-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "171",
+      "num": "#171",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_01_squirrel_clutch_bag.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 0002. Handbag for cosmetics decorative.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:0002._Handbag_for_cosmetics_decorative.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "GAlexandrova"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/171-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/171-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/171-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "172",
+      "num": "#172",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_03_technical_backpacks.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — Avalanche-airbag-system-03.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Avalanche-airbag-system-03.jpg",
+        "licenseLabel": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "User:Nolispanmo"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/172-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/172-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/172-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "173",
+      "num": "#173",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_04_leather_belt_pouch.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — Backpack-1.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Backpack-1.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Wikisafar"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/173-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/173-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/173-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "174",
+      "num": "#174",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_05_grey_backpack_straps.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — Backpack1.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:Backpack1.JPG",
+        "licenseLabel": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Trongphu"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/174-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/174-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/174-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "175",
+      "num": "#175",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_08_blue_strap_watch.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — \"WIN\" wristwatch.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:%22WIN%22_wristwatch.JPG",
+        "licenseLabel": "Public domain",
+        "licenseUrl": null,
+        "author": null
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/175-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/175-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/175-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "176",
+      "num": "#176",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_11_silver_crystal_earrings.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — -365 PV earrings (24116659104).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:-365_PV_earrings_(24116659104).jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "terri_bateman"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/176-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/176-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/176-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "177",
+      "num": "#177",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_13_gray_fedora_hat.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — Homburghoed van grijs haarvilt met iets opstaande rand en donker grijs ripsband langs de bol, objectnr 77836.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:Homburghoed_van_grijs_haarvilt_met_iets_opstaande_rand_en_donker_grijs_ripsband_langs_de_bol,_objectnr_77836.JPG",
+        "licenseLabel": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Museum Rotterdam"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/177-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/177-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/177-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "178",
+      "num": "#178",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_14_brown_fedora_hat.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — Hat worn by Congressman Ford.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:Hat_worn_by_Congressman_Ford.JPG",
+        "licenseLabel": "Public domain",
+        "licenseUrl": null,
+        "author": "Unknown author"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/178-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/178-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/178-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "179",
+      "num": "#179",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_17_aviator_sunglasses.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — American Optical Original Pilot Aviator sunglasses.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:American_Optical_Original_Pilot_Aviator_sunglasses.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Guy Sie"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/179-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/179-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/179-cp.webp"
+        }
+      ]
+    },
+    {
+      "id": "180",
+      "num": "#180",
+      "cat": "accessories",
+      "catLabel": "Accessories",
+      "name": "wiki_acc_19_casio_protrek_watch.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons — 2019120303 Casio ProTrek PRW 60Y-1AER display alarm 2019.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:2019120303_Casio_ProTrek_PRW_60Y-1AER_display_alarm_2019.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "VSchagow"
+      },
+      "images": [
+        {
+          "key": "orig",
+          "src": "/compare-assets/remove-background/180-orig.webp"
+        },
+        {
+          "key": "ih",
+          "src": "/compare-assets/remove-background/180-ih.webp"
+        },
+        {
+          "key": "cp",
+          "src": "/compare-assets/remove-background/180-cp.webp"
+        }
+      ]
+    }
+  ]
+}

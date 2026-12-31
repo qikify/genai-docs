@@ -6,8 +6,8 @@ title: Model Comparisons
 description: Side-by-side visual comparisons of ImagenHub models against other providers.
 ---
 
-# Face Cutout
+# Remove Background
 
-Side-by-side comparison of **ImagenHub** against **Cutout Pro** across 150 test images spanning single portraits, pets, and multi-person scenes.
+Side-by-side comparison of **ImagenHub** against **Cutout Pro** across 180 test images spanning single portraits, pets, multi-person scenes, GenAI artwork, objects, clothing, and accessories.
 
-<CompareWorkspace model="face-cutout" />
+<CompareWorkspace model="remove-background" />

@@ -43,6 +43,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000027186.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 27186)",
+        "url": "http://images.cocodataset.org/val2017/000000027186.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -64,6 +71,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "commons_blonde_hair_bokeh.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Love_is_in_the_Air_(Unsplash).jpg",
+        "licenseLabel": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
       "images": [
         {
           "key": "orig",
@@ -85,6 +99,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000209747.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 209747)",
+        "url": "http://images.cocodataset.org/val2017/000000209747.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -106,6 +127,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000331075.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 331075)",
+        "url": "http://images.cocodataset.org/val2017/000000331075.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -127,6 +155,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000357459.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 357459)",
+        "url": "http://images.cocodataset.org/val2017/000000357459.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -148,6 +183,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000364636.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 364636)",
+        "url": "http://images.cocodataset.org/val2017/000000364636.jpg",
+        "licenseLabel": "CC BY-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -169,6 +211,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000424545.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 424545)",
+        "url": "http://images.cocodataset.org/val2017/000000424545.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -190,6 +239,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "commons_chocolate_persian_purple.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Chocolate_Persian.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
       "images": [
         {
           "key": "orig",
@@ -211,6 +267,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "commons_maine_coon_blue_sky.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Maine_Coon_male_NO_Sigdalskauen_Balder.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
       "images": [
         {
           "key": "orig",
@@ -232,6 +295,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "commons_persian_tortie_fur.jpg",
+      "source": {
+        "dataset": "Wikimedia Commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Persian_Cat_from_Kerala_01.jpg",
+        "licenseLabel": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
       "images": [
         {
           "key": "orig",
@@ -253,6 +323,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "user_white_puppy_fluffy.jpg",
+      "source": {
+        "dataset": "User upload",
+        "label": "User Upload",
+        "url": null,
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -274,6 +351,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000058350.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 58350)",
+        "url": "http://images.cocodataset.org/val2017/000000058350.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -295,6 +379,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000194716.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 194716)",
+        "url": "http://images.cocodataset.org/val2017/000000194716.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -316,6 +407,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "14996438642_58c976f957_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -337,6 +435,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "16033420983_bf2714ea70_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -358,6 +463,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "16756405415_234c47784a_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -379,6 +491,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "27378578609_9fb95e6d18_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -400,6 +519,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "27438080369_61ae60ab4a_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -421,6 +547,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "31727147035_ef01d2496d_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -442,6 +575,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "32680360593_196431a953_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -463,6 +603,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "3284532104_aaf266bfb3_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -484,6 +631,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "48020524488_499f7403f3_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -505,6 +659,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "5568806374_e947232b97_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -526,6 +687,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "5856163574_fd870a0e1d_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -547,6 +715,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "6146816_556eaff97f_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -568,6 +743,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "7050227021_4898a00341_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -589,6 +771,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "8646915801_429929b96a_o.jpg",
+      "source": {
+        "dataset": "PPM-100",
+        "label": "PPM-100 (Portrait Photo Matting)",
+        "url": "https://github.com/ZHKKKe/PPM",
+        "licenseLabel": null,
+        "licenseUrl": null
+      },
       "images": [
         {
           "key": "orig",
@@ -610,6 +799,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000008532.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 8532)",
+        "url": "http://images.cocodataset.org/val2017/000000008532.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -631,6 +827,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000010579.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 10579)",
+        "url": "http://images.cocodataset.org/train2017/000000010579.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -652,6 +855,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000016598.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 16598)",
+        "url": "http://images.cocodataset.org/val2017/000000016598.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -673,6 +883,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000019924.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 19924)",
+        "url": "http://images.cocodataset.org/val2017/000000019924.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -694,6 +911,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000020333.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 20333)",
+        "url": "http://images.cocodataset.org/val2017/000000020333.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -715,6 +939,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000033303.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 33303)",
+        "url": "http://images.cocodataset.org/train2017/000000033303.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -736,6 +967,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000042102.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 42102)",
+        "url": "http://images.cocodataset.org/val2017/000000042102.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -757,6 +995,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000046223.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 46223)",
+        "url": "http://images.cocodataset.org/train2017/000000046223.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -778,6 +1023,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000046371.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 46371)",
+        "url": "http://images.cocodataset.org/train2017/000000046371.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -799,6 +1051,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000048564.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 48564)",
+        "url": "http://images.cocodataset.org/val2017/000000048564.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -820,6 +1079,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000050811.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 50811)",
+        "url": "http://images.cocodataset.org/val2017/000000050811.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -841,6 +1107,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000055528.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 55528)",
+        "url": "http://images.cocodataset.org/val2017/000000055528.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -862,6 +1135,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000071938.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 71938)",
+        "url": "http://images.cocodataset.org/val2017/000000071938.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -883,6 +1163,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000127660.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 127660)",
+        "url": "http://images.cocodataset.org/val2017/000000127660.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -904,6 +1191,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000131444.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 131444)",
+        "url": "http://images.cocodataset.org/val2017/000000131444.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -925,6 +1219,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000168974.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 168974)",
+        "url": "http://images.cocodataset.org/val2017/000000168974.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -946,6 +1247,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000193348.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 193348)",
+        "url": "http://images.cocodataset.org/val2017/000000193348.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -967,6 +1275,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000200421.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 200421)",
+        "url": "http://images.cocodataset.org/val2017/000000200421.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -988,6 +1303,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000201646.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 201646)",
+        "url": "http://images.cocodataset.org/val2017/000000201646.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1009,6 +1331,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000206025.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 206025)",
+        "url": "http://images.cocodataset.org/val2017/000000206025.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1030,6 +1359,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000229111.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 229111)",
+        "url": "http://images.cocodataset.org/val2017/000000229111.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1051,6 +1387,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000229180.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 229180)",
+        "url": "http://images.cocodataset.org/train2017/000000229180.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1072,6 +1415,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000237118.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 237118)",
+        "url": "http://images.cocodataset.org/val2017/000000237118.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1093,6 +1443,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000245026.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 245026)",
+        "url": "http://images.cocodataset.org/val2017/000000245026.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1114,6 +1471,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000248400.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 248400)",
+        "url": "http://images.cocodataset.org/val2017/000000248400.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1135,6 +1499,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000249336.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 249336)",
+        "url": "http://images.cocodataset.org/train2017/000000249336.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1156,6 +1527,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000254368.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 254368)",
+        "url": "http://images.cocodataset.org/val2017/000000254368.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1177,6 +1555,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000254703.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 254703)",
+        "url": "http://images.cocodataset.org/train2017/000000254703.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1198,6 +1583,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000257896.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 257896)",
+        "url": "http://images.cocodataset.org/val2017/000000257896.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1219,6 +1611,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000262895.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 262895)",
+        "url": "http://images.cocodataset.org/val2017/000000262895.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1240,6 +1639,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000271997.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 271997)",
+        "url": "http://images.cocodataset.org/val2017/000000271997.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1261,6 +1667,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000302882.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 302882)",
+        "url": "http://images.cocodataset.org/val2017/000000302882.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1282,6 +1695,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000311394.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 311394)",
+        "url": "http://images.cocodataset.org/val2017/000000311394.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1303,6 +1723,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000322944.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 322944)",
+        "url": "http://images.cocodataset.org/val2017/000000322944.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1324,6 +1751,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000334417.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 334417)",
+        "url": "http://images.cocodataset.org/val2017/000000334417.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1345,6 +1779,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000346968.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 346968)",
+        "url": "http://images.cocodataset.org/val2017/000000346968.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1366,6 +1807,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000349594.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 349594)",
+        "url": "http://images.cocodataset.org/val2017/000000349594.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1387,6 +1835,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000356531.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 356531)",
+        "url": "http://images.cocodataset.org/val2017/000000356531.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1408,6 +1863,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000368212.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 368212)",
+        "url": "http://images.cocodataset.org/val2017/000000368212.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1429,6 +1891,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000389812.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 389812)",
+        "url": "http://images.cocodataset.org/val2017/000000389812.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1450,6 +1919,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000394940.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 394940)",
+        "url": "http://images.cocodataset.org/val2017/000000394940.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1471,6 +1947,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000425361.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 425361)",
+        "url": "http://images.cocodataset.org/val2017/000000425361.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1492,6 +1975,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000456662.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 456662)",
+        "url": "http://images.cocodataset.org/val2017/000000456662.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1513,6 +2003,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000473406.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 473406)",
+        "url": "http://images.cocodataset.org/val2017/000000473406.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1534,6 +2031,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000473869.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 473869)",
+        "url": "http://images.cocodataset.org/val2017/000000473869.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1555,6 +2059,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000474854.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 474854)",
+        "url": "http://images.cocodataset.org/val2017/000000474854.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1576,6 +2087,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000481386.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 481386)",
+        "url": "http://images.cocodataset.org/val2017/000000481386.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1597,6 +2115,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000503755.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 503755)",
+        "url": "http://images.cocodataset.org/val2017/000000503755.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1618,6 +2143,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000506933.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 506933)",
+        "url": "http://images.cocodataset.org/val2017/000000506933.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1639,6 +2171,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000532058.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 532058)",
+        "url": "http://images.cocodataset.org/val2017/000000532058.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1660,6 +2199,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000562243.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 562243)",
+        "url": "http://images.cocodataset.org/val2017/000000562243.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1681,6 +2227,13 @@
       "cat": "single-person",
       "catLabel": "Single Person",
       "name": "coco2017_000000568660.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 568660)",
+        "url": "http://images.cocodataset.org/train2017/000000568660.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1702,6 +2255,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000010363.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 10363)",
+        "url": "http://images.cocodataset.org/val2017/000000010363.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1723,6 +2283,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000015497.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 15497)",
+        "url": "http://images.cocodataset.org/val2017/000000015497.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1744,6 +2311,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000017320.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 17320)",
+        "url": "http://images.cocodataset.org/train2017/000000017320.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1765,6 +2339,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000022192.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 22192)",
+        "url": "http://images.cocodataset.org/val2017/000000022192.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1786,6 +2367,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000032586.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 32586)",
+        "url": "http://images.cocodataset.org/train2017/000000032586.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1807,6 +2395,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000039828.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 39828)",
+        "url": "http://images.cocodataset.org/train2017/000000039828.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1828,6 +2423,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000061333.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 61333)",
+        "url": "http://images.cocodataset.org/val2017/000000061333.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1849,6 +2451,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000063552.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 63552)",
+        "url": "http://images.cocodataset.org/val2017/000000063552.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1870,6 +2479,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000072813.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 72813)",
+        "url": "http://images.cocodataset.org/val2017/000000072813.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1891,6 +2507,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000076417.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 76417)",
+        "url": "http://images.cocodataset.org/val2017/000000076417.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1912,6 +2535,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000077595.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 77595)",
+        "url": "http://images.cocodataset.org/val2017/000000077595.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1933,6 +2563,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000078426.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 78426)",
+        "url": "http://images.cocodataset.org/val2017/000000078426.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1954,6 +2591,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000079196.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 79196)",
+        "url": "http://images.cocodataset.org/train2017/000000079196.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1975,6 +2619,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000080666.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 80666)",
+        "url": "http://images.cocodataset.org/val2017/000000080666.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -1996,6 +2647,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000082807.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 82807)",
+        "url": "http://images.cocodataset.org/val2017/000000082807.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2017,6 +2675,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000110395.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 110395)",
+        "url": "http://images.cocodataset.org/train2017/000000110395.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2038,6 +2703,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000116825.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 116825)",
+        "url": "http://images.cocodataset.org/val2017/000000116825.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2059,6 +2731,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000117789.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 117789)",
+        "url": "http://images.cocodataset.org/train2017/000000117789.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2080,6 +2759,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000118480.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 118480)",
+        "url": "http://images.cocodataset.org/train2017/000000118480.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2101,6 +2787,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000121547.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 121547)",
+        "url": "http://images.cocodataset.org/train2017/000000121547.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2122,6 +2815,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000123765.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 123765)",
+        "url": "http://images.cocodataset.org/train2017/000000123765.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2143,6 +2843,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000131938.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 131938)",
+        "url": "http://images.cocodataset.org/val2017/000000131938.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2164,6 +2871,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000155291.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 155291)",
+        "url": "http://images.cocodataset.org/val2017/000000155291.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2185,6 +2899,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000181859.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 181859)",
+        "url": "http://images.cocodataset.org/val2017/000000181859.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2206,6 +2927,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000186296.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 186296)",
+        "url": "http://images.cocodataset.org/val2017/000000186296.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2227,6 +2955,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000213445.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 213445)",
+        "url": "http://images.cocodataset.org/val2017/000000213445.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2248,6 +2983,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000227044.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 227044)",
+        "url": "http://images.cocodataset.org/val2017/000000227044.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2269,6 +3011,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000245764.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 245764)",
+        "url": "http://images.cocodataset.org/val2017/000000245764.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2290,6 +3039,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000255965.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 255965)",
+        "url": "http://images.cocodataset.org/val2017/000000255965.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2311,6 +3067,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000261161.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 261161)",
+        "url": "http://images.cocodataset.org/val2017/000000261161.jpg",
+        "licenseLabel": "CC BY-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2332,6 +3095,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000304560.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 304560)",
+        "url": "http://images.cocodataset.org/val2017/000000304560.jpg",
+        "licenseLabel": "CC BY-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2353,6 +3123,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000305278.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 305278)",
+        "url": "http://images.cocodataset.org/train2017/000000305278.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2374,6 +3151,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000312213.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 312213)",
+        "url": "http://images.cocodataset.org/val2017/000000312213.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2395,6 +3179,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000329641.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 329641)",
+        "url": "http://images.cocodataset.org/train2017/000000329641.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2416,6 +3207,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000343076.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 343076)",
+        "url": "http://images.cocodataset.org/val2017/000000343076.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2437,6 +3235,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000347930.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 347930)",
+        "url": "http://images.cocodataset.org/val2017/000000347930.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2458,6 +3263,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000353970.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 353970)",
+        "url": "http://images.cocodataset.org/val2017/000000353970.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2479,6 +3291,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000354799.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 354799)",
+        "url": "http://images.cocodataset.org/train2017/000000354799.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2500,6 +3319,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000377575.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 377575)",
+        "url": "http://images.cocodataset.org/val2017/000000377575.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2521,6 +3347,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000386619.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 386619)",
+        "url": "http://images.cocodataset.org/train2017/000000386619.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2542,6 +3375,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000389933.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 389933)",
+        "url": "http://images.cocodataset.org/val2017/000000389933.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2563,6 +3403,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000392818.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 392818)",
+        "url": "http://images.cocodataset.org/val2017/000000392818.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2584,6 +3431,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000407960.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 407960)",
+        "url": "http://images.cocodataset.org/val2017/000000407960.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2605,6 +3459,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000419051.jpg",
+      "source": {
+        "dataset": "COCO 2017 train",
+        "label": "COCO 2017 train (ID: 419051)",
+        "url": "http://images.cocodataset.org/train2017/000000419051.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2626,6 +3487,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000452891.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 452891)",
+        "url": "http://images.cocodataset.org/val2017/000000452891.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2647,6 +3515,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000464522.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 464522)",
+        "url": "http://images.cocodataset.org/val2017/000000464522.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2668,6 +3543,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000491757.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 491757)",
+        "url": "http://images.cocodataset.org/val2017/000000491757.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2689,6 +3571,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000517832.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 517832)",
+        "url": "http://images.cocodataset.org/val2017/000000517832.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2710,6 +3599,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000524280.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 524280)",
+        "url": "http://images.cocodataset.org/val2017/000000524280.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2731,6 +3627,13 @@
       "cat": "dog-cat",
       "catLabel": "Dog & Cat",
       "name": "coco2017_000000568690.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 568690)",
+        "url": "http://images.cocodataset.org/val2017/000000568690.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2752,6 +3655,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000011051.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 11051)",
+        "url": "http://images.cocodataset.org/val2017/000000011051.jpg",
+        "licenseLabel": "CC BY-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2773,6 +3683,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000018380.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 18380)",
+        "url": "http://images.cocodataset.org/val2017/000000018380.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2794,6 +3711,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000025386.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 25386)",
+        "url": "http://images.cocodataset.org/val2017/000000025386.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2815,6 +3739,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000025393.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 25393)",
+        "url": "http://images.cocodataset.org/val2017/000000025393.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2836,6 +3767,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000032334.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 32334)",
+        "url": "http://images.cocodataset.org/val2017/000000032334.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2857,6 +3795,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000032901.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 32901)",
+        "url": "http://images.cocodataset.org/val2017/000000032901.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2878,6 +3823,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000058539.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 58539)",
+        "url": "http://images.cocodataset.org/val2017/000000058539.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2899,6 +3851,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000060102.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 60102)",
+        "url": "http://images.cocodataset.org/val2017/000000060102.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2920,6 +3879,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000068093.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 68093)",
+        "url": "http://images.cocodataset.org/val2017/000000068093.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2941,6 +3907,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000073533.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 73533)",
+        "url": "http://images.cocodataset.org/val2017/000000073533.jpg",
+        "licenseLabel": "CC BY-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2962,6 +3935,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000084674.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 84674)",
+        "url": "http://images.cocodataset.org/val2017/000000084674.jpg",
+        "licenseLabel": "CC BY-NC 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -2983,6 +3963,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000100238.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 100238)",
+        "url": "http://images.cocodataset.org/val2017/000000100238.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -3004,6 +3991,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000109118.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 109118)",
+        "url": "http://images.cocodataset.org/val2017/000000109118.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -3025,6 +4019,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000156076.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 156076)",
+        "url": "http://images.cocodataset.org/val2017/000000156076.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -3046,6 +4047,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000185890.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 185890)",
+        "url": "http://images.cocodataset.org/val2017/000000185890.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -3067,6 +4075,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000192699.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 192699)",
+        "url": "http://images.cocodataset.org/val2017/000000192699.jpg",
+        "licenseLabel": "CC BY-NC-ND 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-nd/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -3088,6 +4103,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000201426.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 201426)",
+        "url": "http://images.cocodataset.org/val2017/000000201426.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -3109,6 +4131,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000286553.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 286553)",
+        "url": "http://images.cocodataset.org/val2017/000000286553.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -3130,6 +4159,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000292082.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 292082)",
+        "url": "http://images.cocodataset.org/val2017/000000292082.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -3151,6 +4187,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000334399.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 334399)",
+        "url": "http://images.cocodataset.org/val2017/000000334399.jpg",
+        "licenseLabel": "CC BY-NC-SA 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-nc-sa/2.0/"
+      },
       "images": [
         {
           "key": "orig",
@@ -3172,6 +4215,13 @@
       "cat": "multi-person",
       "catLabel": "Multi-Person",
       "name": "coco2017_000000412362.jpg",
+      "source": {
+        "dataset": "COCO 2017 val",
+        "label": "COCO 2017 val (ID: 412362)",
+        "url": "http://images.cocodataset.org/val2017/000000412362.jpg",
+        "licenseLabel": "CC BY 2.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/2.0/"
+      },
       "images": [
         {
           "key": "orig",

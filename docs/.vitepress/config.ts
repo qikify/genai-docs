@@ -91,7 +91,7 @@ export default defineConfig({
       { text: 'Teeinblue', link: '/teeinblue/', activeMatch: '/teeinblue/' },
       { text: 'MCP', link: '/mcp/', activeMatch: '/mcp/' },
       { text: 'API Reference', link: '/api/', activeMatch: '/api/' },
-      { text: 'Compare', link: '/compare/face-cutout', activeMatch: '^/compare' },
+      { text: 'Compare', link: '/compare/remove-background', activeMatch: '^/compare' },
       { text: 'imagenhub.ai', link: 'https://imagenhub.ai', target: '_blank' },
     ],
 
@@ -193,8 +193,8 @@ export default defineConfig({
         {
           text: 'Compare',
           items: [
-            { text: 'Face Cutout', link: '/compare/face-cutout' },
             { text: 'Remove Background', link: '/compare/remove-background' },
+            { text: 'Face Cutout', link: '/compare/face-cutout' },
           ],
         },
       ],
