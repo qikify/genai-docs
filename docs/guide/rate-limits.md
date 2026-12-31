@@ -1,38 +1,10 @@
 # Rate Limits & Credits
 
-ImagenHub uses two systems depending on your tier: rate limits for free accounts and credits for paid accounts.
+ImagenHub uses two systems depending on your tier: a daily limit for free accounts and credits for paid accounts.
 
 ## Free tier
 
-Free accounts have two limits: a per-minute limit on every request, and a daily limit on `POST /process`.
-
-### Per-minute limit
-
-When exceeded, you receive a `429` response:
-
-```json
-{
-  "error": {
-    "type": "rate_limit_exceeded",
-    "message": "Rate limit exceeded for minute window."
-  }
-}
-```
-
-Check the `Retry-After` header for when you can retry.
-
-### Daily limit
-
 A Free organization may make 20 requests a day to `POST /process`. The count belongs to the organization and starts again at 00:00 UTC. The request after the twentieth is answered with a `429` [`daily-limit-reached`](/errors/daily-limit-reached) problem and saved as a failed task, and nothing is charged. A subscription lifts the limit.
-
-### Rate limit headers
-
-Every response includes rate limit information:
-
-| Header | Description |
-|--------|-------------|
-| `X-RateLimit-Limit-Minute` | Max requests per minute |
-| `X-RateLimit-Remaining-Minute` | Remaining requests this minute |
 
 ## Paid tier (credits)
 

@@ -132,4 +132,4 @@ The template's `default_inputs` are merged with your request — your values tak
 | `403` | [Insufficient credits](/errors/insufficient-credits) | Top up or start a plan |
 | `403` | Template not accessible | Use your own or a public template |
 | `422` | Validation error | Check request body format |
-| `429` | Rate limited | Wait for `Retry-After` seconds |
+| `429` | [Daily limit reached](/errors/daily-limit-reached) | Wait until `resets_at`, or start a plan |

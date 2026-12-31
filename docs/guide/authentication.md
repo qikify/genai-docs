@@ -44,4 +44,4 @@ AI clients such as Claude sign in to the [MCP server](/mcp/connecting) through t
 |--------|---------|
 | `401`  | Missing or invalid authentication credentials |
 | `403`  | [Insufficient credits](/errors/insufficient-credits) — top up or start a plan; or [key limit reached](/errors/key-limit-reached) — the key has spent its [credit limit](/guide/api-key-limits) for the period |
-| `429`  | Rate limited (free tier): check `Retry-After`, or see the [daily limit](/errors/daily-limit-reached) on `POST /process` |
+| `429`  | [Daily limit reached](/errors/daily-limit-reached): the Free plan's requests to `POST /process` are used up for the day |
